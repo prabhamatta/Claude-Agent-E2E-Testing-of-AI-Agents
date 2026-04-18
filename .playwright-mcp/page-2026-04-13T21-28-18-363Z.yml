@@ -1,0 +1,433 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e100]:
+          - generic [ref=e13]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e101]:
+          - img [ref=e16]
+        - button "Adobe Experience Cloud" [ref=e102]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e22]:
+        - img [ref=e24]
+        - searchbox "Search" [ref=e103]
+      - generic [ref=e27]:
+        - button "Help" [ref=e104]:
+          - img [ref=e30]
+        - button "Notifications and Announcements. Has new announcement" [ref=e105]:
+          - img [ref=e39]
+        - button "Switch to another Solution" [ref=e106]:
+          - img [ref=e43]
+        - button "Profile" [ref=e107]:
+          - figure [ref=e54]:
+            - img "User Profile" [ref=e108]
+  - generic [ref=e57]:
+    - navigation "Side navigation menu" [ref=e58]:
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - link "Home" [ref=e61] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e63]
+            - text: Home
+        - listitem [ref=e65]:
+          - link "AI Assistant" [ref=e66] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e68]
+            - text: AI Assistant
+        - listitem [ref=e71]:
+          - generic [ref=e72]:
+            - heading "AI extensibility" [level=3] [ref=e73]:
+              - button "AI extensibility" [expanded] [ref=e74]:
+                - img [ref=e75]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e77]:
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Business context" [ref=e80] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e82]
+                    - text: Business context
+                - listitem [ref=e84]:
+                  - link "Integrations" [ref=e85] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e87]
+                    - text: Integrations
+    - iframe [active] [ref=e90]:
+      - generic [ref=f11e1]:
+        - generic [ref=f11e385]:
+          - log
+          - log
+        - generic [ref=f11e9]:
+          - banner [ref=f11e10]:
+            - generic [ref=f11e12]:
+              - button "All conversations" [ref=f11e462]:
+                - img [ref=f11e464]
+              - generic [ref=f11e19]: New conversation
+          - generic [ref=f11e23]:
+            - generic [ref=f11e388]:
+              - log "Chat" [ref=f11e24]:
+                - generic [ref=f11e468]:
+                  - generic [ref=f11e654]:
+                    - region "Bot message" [ref=f11e1026]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f11e1030]:
+                        - button "Reasoning complete Completed" [ref=f11e1031]:
+                          - img [ref=f11e1033]
+                          - generic [ref=f11e1035]:
+                            - generic [ref=f11e1037]: Reasoning complete
+                            - img "Completed" [ref=f11e1038]
+                      - generic [ref=f11e1042]:
+                        - generic [ref=f11e1043]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e1047]:
+                          - generic [ref=f11e1049]:
+                            - img [ref=f11e1052]
+                            - heading "Data Onboarding" [level=3] [ref=f11e1057]
+                          - button "Preview" [ref=f11e1059]:
+                            - img [ref=f11e1061]
+                      - generic [ref=f11e1065]:
+                        - generic [ref=f11e1066]: "Chat interface:"
+                        - generic [ref=f11e1069]:
+                          - paragraph [ref=f11e1070]: The first step of the plan is to identify the source and select a file. Please choose from the available options to proceed.
+                          - heading "How would you like to proceed?" [level=2] [ref=f11e1071]
+                          - paragraph [ref=f11e1072]: Before continuing, you need to make a decision. A file selection is required to move forward with the plan.
+                      - generic [ref=f11e1074]:
+                        - generic [ref=f11e1075]: "Chat interface: Select the source you would like to connect."
+                        - generic [ref=f11e1077]:
+                          - heading "Please review:" [level=3] [ref=f11e1079]
+                          - generic [ref=f11e1082]:
+                            - generic [ref=f11e1084]:
+                              - img [ref=f11e1087]
+                              - heading "Sources Catalog" [level=3] [ref=f11e1091]
+                            - button "Preview" [disabled] [ref=f11e1093]:
+                              - img [ref=f11e1095]
+                      - toolbar [ref=f11e1103]:
+                        - button "Provide positive feedback" [ref=f11e1104]:
+                          - img [ref=f11e1106]
+                        - button "Provide suggestions for improvement" [ref=f11e1108]:
+                          - img [ref=f11e1110]
+                    - region "Bot message" [ref=f11e1168]:
+                      - generic [ref=f11e1170]:
+                        - generic [ref=f11e1171]: "Chat interface:"
+                        - paragraph [ref=f11e1177]: Approve
+                      - generic [ref=f11e1179]:
+                        - generic [ref=f11e1180]: "Chat interface:"
+                        - generic [ref=f11e1184]:
+                          - heading "Sources Catalog submitted" [level=3] [ref=f11e1188]
+                          - button "Preview" [ref=f11e1190]:
+                            - img [ref=f11e1192]
+                    - region "Bot message" [ref=f11e1197]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f11e1201]:
+                        - button "Reasoning complete Completed" [ref=f11e1202]:
+                          - img [ref=f11e1204]
+                          - generic [ref=f11e1206]:
+                            - generic [ref=f11e1208]: Reasoning complete
+                            - img "Completed" [ref=f11e1209]
+                      - generic [ref=f11e1213]:
+                        - generic [ref=f11e1214]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e1218]:
+                          - generic [ref=f11e1220]:
+                            - img [ref=f11e1223]
+                            - heading "Data Onboarding" [level=3] [ref=f11e1228]
+                          - button "Preview" [ref=f11e1230]:
+                            - img [ref=f11e1232]
+                      - generic [ref=f11e1236]:
+                        - generic [ref=f11e1237]: "Chat interface:"
+                        - generic [ref=f11e1240]:
+                          - paragraph [ref=f11e1241]: Source selection is done for data onboarding.
+                          - paragraph [ref=f11e1242]: Do you want to proceed to Phase 2 to perform Data Quality Assessment?
+                      - toolbar [ref=f11e1248]:
+                        - button "Provide positive feedback" [ref=f11e1249]:
+                          - img [ref=f11e1251]
+                        - button "Provide suggestions for improvement" [ref=f11e1253]:
+                          - img [ref=f11e1255]
+                    - region "Bot message" [ref=f11e1592]:
+                      - generic [ref=f11e1594]:
+                        - generic [ref=f11e1595]: "Chat interface:"
+                        - paragraph [ref=f11e1601]: proceed
+                    - region "Bot message" [ref=f11e1604]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f11e1608]:
+                        - button "Reasoning complete Completed" [ref=f11e1609]:
+                          - img [ref=f11e1611]
+                          - generic [ref=f11e1613]:
+                            - generic [ref=f11e1615]: Reasoning complete
+                            - img "Completed" [ref=f11e1616]
+                      - generic [ref=f11e1620]:
+                        - generic [ref=f11e1621]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e1625]:
+                          - generic [ref=f11e1627]:
+                            - img [ref=f11e1630]
+                            - heading "Data Onboarding" [level=3] [ref=f11e1635]
+                          - button "Preview" [ref=f11e1637]:
+                            - img [ref=f11e1639]
+                      - generic [ref=f11e1643]:
+                        - generic [ref=f11e1644]: "Chat interface:"
+                        - generic [ref=f11e1647]:
+                          - paragraph [ref=f11e1648]:
+                            - text: The data quality analysis for your dataset,
+                            - strong [ref=f11e1649]: Virtual_Adhoc_Dataset_0fd6ae59-ed2c-4e07-be52-c0b5f9f6b611
+                            - text: ", is complete! Here's what we found:"
+                          - separator [ref=f11e1650]
+                          - heading "Key Insights" [level=3] [ref=f11e1651]:
+                            - strong [ref=f11e1652]: Key Insights
+                          - list [ref=f11e1653]:
+                            - listitem [ref=f11e1654]:
+                              - strong [ref=f11e1655]: "Fields Analyzed:"
+                              - text: 50 fields in total.
+                            - listitem [ref=f11e1656]:
+                              - strong [ref=f11e1657]: "Records Evaluated:"
+                              - text: 10,000 records were reviewed.
+                            - listitem [ref=f11e1658]:
+                              - strong [ref=f11e1659]: "Fields with High Missing Values:"
+                              - text: 2 out of 50 fields (2/50) have missing values above the threshold of 90%.
+                          - separator [ref=f11e1660]
+                          - heading "Actions Required" [level=3] [ref=f11e1661]:
+                            - strong [ref=f11e1662]: Actions Required
+                          - list [ref=f11e1663]:
+                            - listitem [ref=f11e1664]:
+                              - strong [ref=f11e1665]: "Review fields with high missing values:"
+                              - text: Take a closer look at the 2 fields with high missing values. Determine if these fields are critical for your analysis and understand why the data is missing. This could be due to incomplete data collection, optional fields, or data that may be available later.
+                            - listitem [ref=f11e1666]:
+                              - strong [ref=f11e1667]: "Consider the importance of the fields:"
+                              - text: Not all flagged fields may be essential for your goals. You can choose to proceed with the available data and revisit the missing values later if they are not immediately critical.
+                          - separator [ref=f11e1668]
+                          - paragraph [ref=f11e1669]:
+                            - text: You can review the full data quality analysis by clicking on the
+                            - strong [ref=f11e1670]: "\"review\""
+                            - text: button. Let us know if you need further assistance!
+                      - generic [ref=f11e1672]:
+                        - generic [ref=f11e1673]: "Chat interface: Data quality analysis results for 2"
+                        - generic [ref=f11e1675]:
+                          - heading "Please review:" [level=3] [ref=f11e1677]
+                          - generic [ref=f11e1680]:
+                            - heading "Data Quality Analysis Proposal" [level=3] [ref=f11e1684]
+                            - button "Preview" [disabled] [ref=f11e1686]:
+                              - img [ref=f11e1688]
+                      - toolbar [ref=f11e1696]:
+                        - button "Provide positive feedback" [ref=f11e1697]:
+                          - img [ref=f11e1699]
+                        - button "Provide suggestions for improvement" [ref=f11e1701]:
+                          - img [ref=f11e1703]
+                    - region "Bot message" [ref=f11e1841]:
+                      - generic [ref=f11e1843]:
+                        - generic [ref=f11e1844]: "Chat interface:"
+                        - paragraph [ref=f11e1850]: Approve
+                      - generic [ref=f11e1852]:
+                        - generic [ref=f11e1853]: "Chat interface:"
+                        - generic [ref=f11e1857]:
+                          - heading "Data Quality Analysis Proposal submitted" [level=3] [ref=f11e1861]
+                          - button "Preview" [ref=f11e1863]:
+                            - img [ref=f11e1865]
+                    - region "Bot message" [ref=f11e1870]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f11e1874]:
+                        - button "Reasoning complete Completed" [ref=f11e1875]:
+                          - img [ref=f11e1877]
+                          - generic [ref=f11e1879]:
+                            - generic [ref=f11e1881]: Reasoning complete
+                            - img "Completed" [ref=f11e1882]
+                      - generic [ref=f11e1886]:
+                        - generic [ref=f11e1887]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e1891]:
+                          - generic [ref=f11e1893]:
+                            - img [ref=f11e1896]
+                            - heading "Data Onboarding" [level=3] [ref=f11e1901]
+                          - button "Preview" [ref=f11e1903]:
+                            - img [ref=f11e1905]
+                      - generic [ref=f11e1909]:
+                        - generic [ref=f11e1910]: "Chat interface:"
+                        - generic [ref=f11e1913]:
+                          - heading "Data quality analysis" [level=2] [ref=f11e1914]
+                          - paragraph [ref=f11e1915]: You reviewed the data quality report. Your responses have been saved and can be viewed above.
+                          - paragraph [ref=f11e1916]:
+                            - text: ✅
+                            - strong [ref=f11e1917]: 50 fields were reviewed. 2 fields were removed in total.
+                          - paragraph [ref=f11e1918]: Do you want to proceed to Phase 3 to perform Semantic Enrichment?
+                      - generic [ref=f11e1922]:
+                        - generic [ref=f11e1923]:
+                          - radiogroup [ref=f11e1925]:
+                            - button "Related Suggestions" [pressed] [ref=f11e1926]:
+                              - generic [ref=f11e1927]: Related Suggestions
+                          - toolbar [ref=f11e1929]:
+                            - button "Provide positive feedback" [ref=f11e1930]:
+                              - img [ref=f11e1932]
+                            - button "Provide suggestions for improvement" [ref=f11e1934]:
+                              - img [ref=f11e1936]
+                        - generic [ref=f11e1940]:
+                          - 'button "Use prompt: open the data quality analysis" [ref=f11e1941]':
+                            - img [ref=f11e1943]
+                            - generic [ref=f11e1945]: open the data quality analysis
+                          - 'button "Use prompt: remove fields with greater than 50% nulls" [ref=f11e1946]':
+                            - img [ref=f11e1948]
+                            - generic [ref=f11e1950]: remove fields with greater than 50% nulls
+                    - region "Bot message" [ref=f11e2757]:
+                      - generic [ref=f11e2759]:
+                        - generic [ref=f11e2760]: "Chat interface:"
+                        - paragraph [ref=f11e2766]: Proceed
+                    - region "Bot message" [ref=f11e2769]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f11e2773]:
+                        - button "Reasoning complete Completed" [ref=f11e2774]:
+                          - img [ref=f11e2776]
+                          - generic [ref=f11e2778]:
+                            - generic [ref=f11e2780]: Reasoning complete
+                            - img "Completed" [ref=f11e2781]
+                      - generic [ref=f11e2785]:
+                        - generic [ref=f11e2786]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e2790]:
+                          - generic [ref=f11e2792]:
+                            - img [ref=f11e2795]
+                            - heading "Data Onboarding" [level=3] [ref=f11e2800]
+                          - button "Preview" [ref=f11e2802]:
+                            - img [ref=f11e2804]
+                      - generic [ref=f11e2808]:
+                        - generic [ref=f11e2809]: "Chat interface:"
+                        - generic [ref=f11e2812]:
+                          - paragraph [ref=f11e2813]: Semantic enrichment of your dataset is now in progress. This step may take some time to complete, and the plan will resume automatically once the enrichment is finished.
+                          - paragraph [ref=f11e2814]: You will be notified as soon as the task completes and we are ready to move forward with the next phase.
+                      - generic [ref=f11e2816]:
+                        - generic [ref=f11e2817]: "Chat interface:"
+                        - generic [ref=f11e2820]:
+                          - heading "Semantic Enrichment Results" [level=3] [ref=f11e2821]
+                          - paragraph [ref=f11e2822]: Semantic enrichment ensures your data fields are clearly defined and meaningful, unlocking powerful capabilities like accurate segmentation, personalization, and AI-driven insights in Adobe Experience Platform.
+                          - separator [ref=f11e2823]
+                          - paragraph [ref=f11e2824]:
+                            - strong [ref=f11e2825]: "Summary of Results:"
+                          - list [ref=f11e2826]:
+                            - listitem [ref=f11e2827]:
+                              - strong [ref=f11e2828]: "Total Fields Analyzed:"
+                              - text: "48"
+                            - listitem [ref=f11e2829]:
+                              - strong [ref=f11e2830]: "Clear Fields:"
+                              - text: "48"
+                            - listitem [ref=f11e2831]:
+                              - strong [ref=f11e2832]: "Vague Fields:"
+                              - text: "0"
+                          - paragraph [ref=f11e2833]: Great news! All fields in your dataset have clear definitions and are ready for use. No further action is required at this time.
+                          - separator [ref=f11e2834]
+                          - paragraph [ref=f11e2835]:
+                            - strong [ref=f11e2836]: "Suggested Actions:"
+                          - list [ref=f11e2837]:
+                            - listitem [ref=f11e2838]:
+                              - strong [ref=f11e2839]: "Review Field Definitions:"
+                              - text: While no immediate improvements are needed, it's always a good practice to periodically review field definitions to ensure they remain relevant and meaningful.
+                            - listitem [ref=f11e2840]:
+                              - strong [ref=f11e2841]: "Leverage Your Data:"
+                              - text: With all fields clearly defined, you can confidently use your dataset for downstream use cases like segmentation, personalization, and advanced analytics.
+                          - paragraph [ref=f11e2842]:
+                            - text: You can review the full semantic enrichment analysis by clicking on the
+                            - strong [ref=f11e2843]: "\"review\""
+                            - text: button.
+                      - generic [ref=f11e2845]:
+                        - generic [ref=f11e2846]: "Chat interface: Semantic enrichment results for Virtual_Adhoc_Dataset_0fd6ae59-ed2c-4e07-be52-c0b5f9f6b611"
+                        - generic [ref=f11e2848]:
+                          - heading "Please review:" [level=3] [ref=f11e2850]
+                          - generic [ref=f11e2853]:
+                            - generic [ref=f11e2855]:
+                              - img [ref=f11e2858]
+                              - heading "Semantic Enrichment Proposal" [level=3] [ref=f11e2862]
+                            - button "Preview" [disabled] [ref=f11e2864]:
+                              - img [ref=f11e2866]
+                      - toolbar [ref=f11e2874]:
+                        - button "Provide positive feedback" [ref=f11e2875]:
+                          - img [ref=f11e2877]
+                        - button "Provide suggestions for improvement" [ref=f11e2879]:
+                          - img [ref=f11e2881]
+                    - region "Bot message" [ref=f11e3011]:
+                      - generic [ref=f11e3013]:
+                        - generic [ref=f11e3014]: "Chat interface:"
+                        - paragraph [ref=f11e3020]: Approve
+                      - generic [ref=f11e3022]:
+                        - generic [ref=f11e3023]: "Chat interface:"
+                        - generic [ref=f11e3027]:
+                          - heading "Semantic Enrichment Proposal submitted" [level=3] [ref=f11e3031]
+                          - button "Preview" [ref=f11e3033]:
+                            - img [ref=f11e3035]
+                    - region "Bot message" [ref=f11e3040]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f11e3044]:
+                        - button "Reasoning complete Completed" [ref=f11e3045]:
+                          - img [ref=f11e3047]
+                          - generic [ref=f11e3049]:
+                            - generic [ref=f11e3051]: Reasoning complete
+                            - img "Completed" [ref=f11e3052]
+                      - generic [ref=f11e3056]:
+                        - generic [ref=f11e3057]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e3061]:
+                          - generic [ref=f11e3063]:
+                            - img [ref=f11e3066]
+                            - heading "Data Onboarding" [level=3] [ref=f11e3071]
+                          - button "Preview" [ref=f11e3073]:
+                            - img [ref=f11e3075]
+                      - generic [ref=f11e3079]:
+                        - generic [ref=f11e3080]: "Chat interface:"
+                        - generic [ref=f11e3083]:
+                          - paragraph [ref=f11e3084]: You reviewed the semantic enrichment report. Your responses have been saved and can be viewed above.
+                          - paragraph [ref=f11e3085]: Do you want to proceed to Phase 4 to perform Schema Field Mapping and Schema Generation?
+                      - generic [ref=f11e3089]:
+                        - generic [ref=f11e3090]:
+                          - radiogroup [ref=f11e3092]:
+                            - button "Related Suggestions" [pressed] [ref=f11e3093]:
+                              - generic [ref=f11e3094]: Related Suggestions
+                          - toolbar [ref=f11e3096]:
+                            - button "Provide positive feedback" [ref=f11e3097]:
+                              - img [ref=f11e3099]
+                            - button "Provide suggestions for improvement" [ref=f11e3101]:
+                              - img [ref=f11e3103]
+                        - 'button "Use prompt: modify the existing semantic enrichment report" [ref=f11e3108]':
+                          - img [ref=f11e3110]
+                          - generic [ref=f11e3112]: modify the existing semantic enrichment report
+                  - generic [ref=f11e469]:
+                    - region "Bot message" [ref=f11e3114]:
+                      - generic [ref=f11e3116]:
+                        - generic [ref=f11e3117]: "Chat interface:"
+                        - paragraph [ref=f11e3123]: Proceed
+                    - region "Bot message" [ref=f11e3125]:
+                      - heading "Calling dataonboarding_agent with input \"Determine the XDM base class for the source data\"" [level=3] [ref=f11e3176]:
+                        - button "Calling dataonboarding_agent with input \"Determine the XDM base class for the source data\"" [ref=f11e3177]:
+                          - img [ref=f11e3132]
+                          - generic [ref=f11e3134]:
+                            - generic [ref=f11e3135]: Calling dataonboarding_agent with input "Determine the XDM base class for the source data"
+                            - progressbar "In progress" [ref=f11e3136]:
+                              - img [ref=f11e3137]
+                      - generic [ref=f11e3144]:
+                        - generic [ref=f11e3145]: "Chat interface: Data Onboarding"
+                        - generic [ref=f11e3149]:
+                          - generic [ref=f11e3151]:
+                            - img [ref=f11e3154]
+                            - heading "Data Onboarding" [level=3] [ref=f11e3159]
+                          - button "Preview" [ref=f11e3161]:
+                            - img [ref=f11e3163]
+                      - generic "Loading content" [ref=f11e3167]:
+                        - img [ref=f11e3168]
+              - button "Scroll to bottom" [ref=f11e26]:
+                - img [ref=f11e28]
+            - generic [ref=f11e33]:
+              - generic [ref=f11e795]:
+                - generic [ref=f11e796]:
+                  - generic [ref=f11e797]:
+                    - img [ref=f11e800]
+                    - heading "Data Onboarding:" [level=3] [ref=f11e805]
+                  - generic [ref=f11e806]:
+                    - generic [ref=f11e807]: Schema Field Mapping and Schema Generation
+                    - generic [ref=f11e808]: 4 / 5
+                - button "Preview" [ref=f11e810]:
+                  - img [ref=f11e812]
+              - generic [ref=f11e34]:
+                - generic [ref=f11e35]:
+                  - group [ref=f11e38]:
+                    - textbox "Chat input" [active] [ref=f11e2123]:
+                      - paragraph [ref=f11e3171]
+                  - generic [ref=f11e42]:
+                    - generic [ref=f11e43]:
+                      - button "Data & object autocomplete" [ref=f11e44]:
+                        - img [ref=f11e46]
+                      - button "Prompt library" [ref=f11e48]:
+                        - img [ref=f11e50]
+                        - generic [ref=f11e53]: Prompt library
+                      - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f11e386]:
+                        - generic [ref=f11e55]:
+                          - img [ref=f11e57]
+                          - generic [ref=f11e61]: Experience Platform • L817 - Summit 2026 (VA7)
+                    - button "Stop" [ref=f11e3172]:
+                      - img [ref=f11e3174]
+                - generic [ref=f11e68]:
+                  - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+                  - link "Please verify all generated responses." [ref=f11e69] [cursor=pointer]:
+                    - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html

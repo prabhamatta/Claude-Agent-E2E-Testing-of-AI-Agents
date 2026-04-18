@@ -1,0 +1,29 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e100]:
+          - generic [ref=e13]: Skip to main content
+        - button "Adobe Experience Cloud" [ref=e329]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e332]:
+        - img [ref=e334]
+        - searchbox "Search" [ref=e336]
+      - generic [ref=e27]:
+        - button "Launch sidebar" [ref=e123]:
+          - img [ref=e125]
+        - button "Help" [ref=e337]:
+          - img [ref=e339]
+        - button "Notifications and Announcements. Has new announcement" [ref=e105]:
+          - img [ref=e39]
+        - button "Switch to another Solution" [ref=e106]:
+          - img [ref=e43]
+        - button "Profile" [ref=e107]:
+          - figure [ref=e54]:
+            - img "User Profile" [ref=e108]
+  - generic [ref=e343]:
+    - iframe [ref=e344]:
+      
+    - progressbar "Loading" [ref=e348]:
+      - img [ref=e349]

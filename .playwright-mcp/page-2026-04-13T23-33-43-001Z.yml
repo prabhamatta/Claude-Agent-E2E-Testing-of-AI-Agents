@@ -1,0 +1,129 @@
+- generic [ref=e17]:
+  - banner [ref=e19]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - button "Skip to main content" [ref=e24]:
+          - generic [ref=e25]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e64]:
+          - img [ref=e66]
+        - button "Adobe Experience Cloud" [ref=e26]:
+          - img
+          - generic [ref=e27]: Adobe Experience Cloud
+      - group [ref=e70]:
+        - img [ref=e72]
+        - searchbox "Search" [ref=e74]
+      - generic [ref=e28]:
+        - button "Help" [ref=e29]:
+          - img [ref=e31]
+        - button "Notifications and Announcements. Has new announcement" [ref=e115]:
+          - img [ref=e79]
+        - button "Switch to another Solution" [ref=e40]:
+          - img [ref=e42]
+        - button "Profile" [ref=e52]:
+          - figure [ref=e53]:
+            - img "User Profile" [ref=e81]
+  - generic [ref=e54]:
+    - navigation "Side navigation menu" [ref=e83]:
+      - list [ref=e84]:
+        - listitem [ref=e85]:
+          - link "Home" [ref=e86] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e88]
+            - text: Home
+        - listitem [ref=e90]:
+          - link "AI Assistant" [ref=e91] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e93]
+            - text: AI Assistant
+        - listitem [ref=e96]:
+          - generic [ref=e97]:
+            - heading "AI extensibility" [level=3] [ref=e98]:
+              - button "AI extensibility" [expanded] [ref=e99]:
+                - img [ref=e100]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e102]:
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - link "Business context" [ref=e105] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e107]
+                    - text: Business context
+                - listitem [ref=e109]:
+                  - link "Integrations" [ref=e110] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e112]
+                    - text: Integrations
+    - iframe [active] [ref=e114]:
+      - generic [ref=f1e9]:
+        - banner [ref=f1e10]:
+          - generic [ref=f1e12]:
+            - button "All conversations" [ref=f1e13]:
+              - img [ref=f1e15]
+            - generic [ref=f1e19]: New conversation
+        - generic [ref=f1e23]:
+          - generic [ref=f1e220]:
+            - log "Chat" [ref=f1e24]:
+              - generic [ref=f1e221]:
+                - generic [ref=f1e275]:
+                  - region "Bot message" [ref=f1e278]:
+                    - generic [ref=f1e280]:
+                      - generic [ref=f1e281]: "Chat interface:"
+                      - paragraph [ref=f1e287]: Hi AI Assistant!
+                  - region "Bot message" [ref=f1e290]:
+                    - generic [ref=f1e292]:
+                      - generic [ref=f1e293]: "Chat interface:"
+                      - paragraph [ref=f1e297]: Hello! How can I help you today with your Adobe Experience Platform tasks or questions?
+                    - toolbar [ref=f1e303]:
+                      - button "Provide positive feedback" [ref=f1e304]:
+                        - img [ref=f1e306]
+                      - button "Provide suggestions for improvement" [ref=f1e308]:
+                        - img [ref=f1e310]
+                  - region "Bot message" [ref=f1e361]:
+                    - generic [ref=f1e363]:
+                      - generic [ref=f1e364]: "Chat interface:"
+                      - paragraph [ref=f1e370]: Could you optimize the SQL below?
+                  - region "Bot message" [ref=f1e373]:
+                    - generic [ref=f1e375]:
+                      - generic [ref=f1e376]: "Chat interface:"
+                      - paragraph [ref=f1e380]: Could you please provide the SQL query you want to optimize? Once you share the query text, I can help with optimization.
+                    - toolbar [ref=f1e386]:
+                      - button "Provide positive feedback" [ref=f1e387]:
+                        - img [ref=f1e389]
+                      - button "Provide suggestions for improvement" [ref=f1e391]:
+                        - img [ref=f1e393]
+                - generic [ref=f1e222]:
+                  - region "Bot message" [ref=f1e396]:
+                    - generic [ref=f1e398]:
+                      - generic [ref=f1e399]: "Chat interface:"
+                      - generic [ref=f1e401]:
+                        - paragraph [ref=f1e405]: WITH order_summary AS ( SELECT customer_id, COUNT(*) AS total_orders, MAX(order_date) AS last_order_date FROM luma_orders GROUP BY customer_id ), web_events_filtered AS ( SELECT * FROM luma_web_events WHERE LOWER(event_type) IN ('product_view', 'purchase') ) SELECT DISTINCT p.customer_id, p.first_name, p.last_name, p.email, p.state, o.order_id, o.order_date, pc.product_name, pc.category, we.event_type, we.event_timestamp, os.total_orders, os.last_order_date FROM luma_profiles p LEFT JOIN luma_orders o ON p.customer_id = o.customer_id LEFT JOIN luma_product_catalog pc ON o.product_id = pc.product_id LEFT JOIN web_events_filtered we ON p.customer_id = we.customer_id LEFT JOIN order_summary os ON p.customer_id = os.customer_id WHERE UPPER(p.state) IN ('CA', 'NY', 'WA') AND DATE(o.order_date) >= DATE('2024-01-01') ORDER BY o.order_date DESC;
+                        - button "Expand" [ref=f1e406]:
+                          - img [ref=f1e408]
+                          - generic [ref=f1e410]: Expand
+                  - region "Bot message" [ref=f1e412]:
+                    - generic "Loading content" [ref=f1e414]:
+                      - img [ref=f1e415]
+            - button "Scroll to bottom" [ref=f1e26]:
+              - img [ref=f1e28]
+          - generic [ref=f1e34]:
+            - generic [ref=f1e35]:
+              - group [ref=f1e38]:
+                - textbox "Chat input" [active] [ref=f1e354]:
+                  - paragraph [ref=f1e418]
+              - generic [ref=f1e42]:
+                - generic [ref=f1e43]:
+                  - button "Data & object autocomplete" [ref=f1e44]:
+                    - img [ref=f1e46]
+                  - button "Prompt library" [ref=f1e48]:
+                    - img [ref=f1e50]
+                    - generic [ref=f1e53]: Prompt library
+                  - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f1e54]:
+                    - generic [ref=f1e55]:
+                      - img [ref=f1e57]
+                      - generic [ref=f1e61]: Experience Platform • L817 - Summit 2026 (VA7)
+                - button "Stop" [ref=f1e419]:
+                  - img [ref=f1e421]
+            - generic [ref=f1e68]:
+              - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+              - link "Please verify all generated responses." [ref=f1e69] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html

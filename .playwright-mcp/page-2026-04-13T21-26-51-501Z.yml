@@ -1,0 +1,766 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e100]:
+          - generic [ref=e13]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e101]:
+          - img [ref=e16]
+        - button "Adobe Experience Cloud" [ref=e102]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e22]:
+        - img [ref=e24]
+        - searchbox "Search" [ref=e103]
+      - generic [ref=e27]:
+        - button "Help" [ref=e104]:
+          - img [ref=e30]
+        - button "Notifications and Announcements. Has new announcement" [ref=e105]:
+          - img [ref=e39]
+        - button "Switch to another Solution" [ref=e106]:
+          - img [ref=e43]
+        - button "Profile" [ref=e107]:
+          - figure [ref=e54]:
+            - img "User Profile" [ref=e108]
+  - generic [ref=e57]:
+    - navigation "Side navigation menu" [ref=e58]:
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - link "Home" [ref=e61] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e63]
+            - text: Home
+        - listitem [ref=e65]:
+          - link "AI Assistant" [ref=e66] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e68]
+            - text: AI Assistant
+        - listitem [ref=e71]:
+          - generic [ref=e72]:
+            - heading "AI extensibility" [level=3] [ref=e73]:
+              - button "AI extensibility" [expanded] [ref=e74]:
+                - img [ref=e75]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e77]:
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Business context" [ref=e80] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e82]
+                    - text: Business context
+                - listitem [ref=e84]:
+                  - link "Integrations" [ref=e85] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e87]
+                    - text: Integrations
+    - iframe [active] [ref=e90]:
+      - generic [active] [ref=f11e1]:
+        - generic [ref=f11e385]:
+          - log
+          - log
+        - generic [ref=f11e8]:
+          - generic [ref=f11e9]:
+            - banner [ref=f11e10]:
+              - generic [ref=f11e12]:
+                - button "All conversations" [ref=f11e462]:
+                  - img [ref=f11e464]
+                - generic [ref=f11e19]: New conversation
+            - generic [ref=f11e23]:
+              - generic [ref=f11e388]:
+                - log "Chat" [ref=f11e24]:
+                  - generic [ref=f11e468]:
+                    - generic [ref=f11e654]:
+                      - region "Bot message" [ref=f11e657]:
+                        - generic [ref=f11e659]:
+                          - generic [ref=f11e660]: "Chat interface:"
+                          - paragraph [ref=f11e666]: Help me onboard data to AEP
+                      - region "Bot message" [ref=f11e669]:
+                        - heading "Reasoning complete Completed" [level=3] [ref=f11e673]:
+                          - button "Reasoning complete Completed" [ref=f11e674]:
+                            - img [ref=f11e676]
+                            - generic [ref=f11e678]:
+                              - generic [ref=f11e680]: Reasoning complete
+                              - img "Completed" [ref=f11e681]
+                        - generic [ref=f11e685]:
+                          - generic [ref=f11e686]: "Chat interface: Data Onboarding"
+                          - generic [ref=f11e690]:
+                            - generic [ref=f11e692]:
+                              - img [ref=f11e695]
+                              - heading "Data Onboarding" [level=3] [ref=f11e700]
+                            - button "Preview" [ref=f11e702]:
+                              - img [ref=f11e704]
+                        - generic [ref=f11e708]:
+                          - generic [ref=f11e709]: "Chat interface:"
+                          - generic [ref=f11e712]:
+                            - paragraph [ref=f11e713]: "I have created a plan to help you onboard data to Adobe Experience Platform. Here are the phases included:"
+                            - list [ref=f11e714]:
+                              - listitem [ref=f11e715]: Source Connection
+                              - listitem [ref=f11e716]: Data Quality Assessment
+                              - listitem [ref=f11e717]: Semantic Enrichment
+                              - listitem [ref=f11e718]: Schema Field Mapping and Schema Generation
+                              - listitem [ref=f11e719]: Data Ingestion
+                            - paragraph [ref=f11e720]: Would you like to proceed with this plan?
+                        - toolbar [ref=f11e726]:
+                          - button "Provide positive feedback" [ref=f11e727]:
+                            - img [ref=f11e729]
+                          - button "Provide suggestions for improvement" [ref=f11e731]:
+                            - img [ref=f11e733]
+                      - region "Bot message" [ref=f11e1014]:
+                        - generic [ref=f11e1016]:
+                          - generic [ref=f11e1017]: "Chat interface:"
+                          - paragraph [ref=f11e1023]: Proceed
+                      - region "Bot message" [ref=f11e1026]:
+                        - heading "Reasoning complete Completed" [level=3] [ref=f11e1030]:
+                          - button "Reasoning complete Completed" [ref=f11e1031]:
+                            - img [ref=f11e1033]
+                            - generic [ref=f11e1035]:
+                              - generic [ref=f11e1037]: Reasoning complete
+                              - img "Completed" [ref=f11e1038]
+                        - generic [ref=f11e1042]:
+                          - generic [ref=f11e1043]: "Chat interface: Data Onboarding"
+                          - generic [ref=f11e1047]:
+                            - generic [ref=f11e1049]:
+                              - img [ref=f11e1052]
+                              - heading "Data Onboarding" [level=3] [ref=f11e1057]
+                            - button "Preview" [ref=f11e1059]:
+                              - img [ref=f11e1061]
+                        - generic [ref=f11e1065]:
+                          - generic [ref=f11e1066]: "Chat interface:"
+                          - generic [ref=f11e1069]:
+                            - paragraph [ref=f11e1070]: The first step of the plan is to identify the source and select a file. Please choose from the available options to proceed.
+                            - heading "How would you like to proceed?" [level=2] [ref=f11e1071]
+                            - paragraph [ref=f11e1072]: Before continuing, you need to make a decision. A file selection is required to move forward with the plan.
+                        - generic [ref=f11e1074]:
+                          - generic [ref=f11e1075]: "Chat interface: Select the source you would like to connect."
+                          - generic [ref=f11e1077]:
+                            - heading "Please review:" [level=3] [ref=f11e1079]
+                            - generic [ref=f11e1082]:
+                              - generic [ref=f11e1084]:
+                                - img [ref=f11e1087]
+                                - heading "Sources Catalog" [level=3] [ref=f11e1091]
+                              - button "Preview" [disabled] [ref=f11e1093]:
+                                - img [ref=f11e1095]
+                        - toolbar [ref=f11e1103]:
+                          - button "Provide positive feedback" [ref=f11e1104]:
+                            - img [ref=f11e1106]
+                          - button "Provide suggestions for improvement" [ref=f11e1108]:
+                            - img [ref=f11e1110]
+                      - region "Bot message" [ref=f11e1168]:
+                        - generic [ref=f11e1170]:
+                          - generic [ref=f11e1171]: "Chat interface:"
+                          - paragraph [ref=f11e1177]: Approve
+                        - generic [ref=f11e1179]:
+                          - generic [ref=f11e1180]: "Chat interface:"
+                          - generic [ref=f11e1184]:
+                            - heading "Sources Catalog submitted" [level=3] [ref=f11e1188]
+                            - button "Preview" [ref=f11e1190]:
+                              - img [ref=f11e1192]
+                      - region "Bot message" [ref=f11e1197]:
+                        - heading "Reasoning complete Completed" [level=3] [ref=f11e1201]:
+                          - button "Reasoning complete Completed" [ref=f11e1202]:
+                            - img [ref=f11e1204]
+                            - generic [ref=f11e1206]:
+                              - generic [ref=f11e1208]: Reasoning complete
+                              - img "Completed" [ref=f11e1209]
+                        - generic [ref=f11e1213]:
+                          - generic [ref=f11e1214]: "Chat interface: Data Onboarding"
+                          - generic [ref=f11e1218]:
+                            - generic [ref=f11e1220]:
+                              - img [ref=f11e1223]
+                              - heading "Data Onboarding" [level=3] [ref=f11e1228]
+                            - button "Preview" [ref=f11e1230]:
+                              - img [ref=f11e1232]
+                        - generic [ref=f11e1236]:
+                          - generic [ref=f11e1237]: "Chat interface:"
+                          - generic [ref=f11e1240]:
+                            - paragraph [ref=f11e1241]: Source selection is done for data onboarding.
+                            - paragraph [ref=f11e1242]: Do you want to proceed to Phase 2 to perform Data Quality Assessment?
+                        - toolbar [ref=f11e1248]:
+                          - button "Provide positive feedback" [ref=f11e1249]:
+                            - img [ref=f11e1251]
+                          - button "Provide suggestions for improvement" [ref=f11e1253]:
+                            - img [ref=f11e1255]
+                      - region "Bot message" [ref=f11e1592]:
+                        - generic [ref=f11e1594]:
+                          - generic [ref=f11e1595]: "Chat interface:"
+                          - paragraph [ref=f11e1601]: proceed
+                      - region "Bot message" [ref=f11e1604]:
+                        - heading "Reasoning complete Completed" [level=3] [ref=f11e1608]:
+                          - button "Reasoning complete Completed" [ref=f11e1609]:
+                            - img [ref=f11e1611]
+                            - generic [ref=f11e1613]:
+                              - generic [ref=f11e1615]: Reasoning complete
+                              - img "Completed" [ref=f11e1616]
+                        - generic [ref=f11e1620]:
+                          - generic [ref=f11e1621]: "Chat interface: Data Onboarding"
+                          - generic [ref=f11e1625]:
+                            - generic [ref=f11e1627]:
+                              - img [ref=f11e1630]
+                              - heading "Data Onboarding" [level=3] [ref=f11e1635]
+                            - button "Preview" [ref=f11e1637]:
+                              - img [ref=f11e1639]
+                        - generic [ref=f11e1643]:
+                          - generic [ref=f11e1644]: "Chat interface:"
+                          - generic [ref=f11e1647]:
+                            - paragraph [ref=f11e1648]:
+                              - text: The data quality analysis for your dataset,
+                              - strong [ref=f11e1649]: Virtual_Adhoc_Dataset_0fd6ae59-ed2c-4e07-be52-c0b5f9f6b611
+                              - text: ", is complete! Here's what we found:"
+                            - separator [ref=f11e1650]
+                            - heading "Key Insights" [level=3] [ref=f11e1651]:
+                              - strong [ref=f11e1652]: Key Insights
+                            - list [ref=f11e1653]:
+                              - listitem [ref=f11e1654]:
+                                - strong [ref=f11e1655]: "Fields Analyzed:"
+                                - text: 50 fields in total.
+                              - listitem [ref=f11e1656]:
+                                - strong [ref=f11e1657]: "Records Evaluated:"
+                                - text: 10,000 records were reviewed.
+                              - listitem [ref=f11e1658]:
+                                - strong [ref=f11e1659]: "Fields with High Missing Values:"
+                                - text: 2 out of 50 fields (2/50) have missing values above the threshold of 90%.
+                            - separator [ref=f11e1660]
+                            - heading "Actions Required" [level=3] [ref=f11e1661]:
+                              - strong [ref=f11e1662]: Actions Required
+                            - list [ref=f11e1663]:
+                              - listitem [ref=f11e1664]:
+                                - strong [ref=f11e1665]: "Review fields with high missing values:"
+                                - text: Take a closer look at the 2 fields with high missing values. Determine if these fields are critical for your analysis and understand why the data is missing. This could be due to incomplete data collection, optional fields, or data that may be available later.
+                              - listitem [ref=f11e1666]:
+                                - strong [ref=f11e1667]: "Consider the importance of the fields:"
+                                - text: Not all flagged fields may be essential for your goals. You can choose to proceed with the available data and revisit the missing values later if they are not immediately critical.
+                            - separator [ref=f11e1668]
+                            - paragraph [ref=f11e1669]:
+                              - text: You can review the full data quality analysis by clicking on the
+                              - strong [ref=f11e1670]: "\"review\""
+                              - text: button. Let us know if you need further assistance!
+                        - generic [ref=f11e1672]:
+                          - generic [ref=f11e1673]: "Chat interface: Data quality analysis results for 2"
+                          - generic [ref=f11e1675]:
+                            - heading "Please review:" [level=3] [ref=f11e1677]
+                            - generic [ref=f11e1680]:
+                              - heading "Data Quality Analysis Proposal" [level=3] [ref=f11e1684]
+                              - button "Preview" [disabled] [ref=f11e1686]:
+                                - img [ref=f11e1688]
+                        - toolbar [ref=f11e1696]:
+                          - button "Provide positive feedback" [ref=f11e1697]:
+                            - img [ref=f11e1699]
+                          - button "Provide suggestions for improvement" [ref=f11e1701]:
+                            - img [ref=f11e1703]
+                      - region "Bot message" [ref=f11e1841]:
+                        - generic [ref=f11e1843]:
+                          - generic [ref=f11e1844]: "Chat interface:"
+                          - paragraph [ref=f11e1850]: Approve
+                        - generic [ref=f11e1852]:
+                          - generic [ref=f11e1853]: "Chat interface:"
+                          - generic [ref=f11e1857]:
+                            - heading "Data Quality Analysis Proposal submitted" [level=3] [ref=f11e1861]
+                            - button "Preview" [ref=f11e1863]:
+                              - img [ref=f11e1865]
+                      - region "Bot message" [ref=f11e1870]:
+                        - heading "Reasoning complete Completed" [level=3] [ref=f11e1874]:
+                          - button "Reasoning complete Completed" [ref=f11e1875]:
+                            - img [ref=f11e1877]
+                            - generic [ref=f11e1879]:
+                              - generic [ref=f11e1881]: Reasoning complete
+                              - img "Completed" [ref=f11e1882]
+                        - generic [ref=f11e1886]:
+                          - generic [ref=f11e1887]: "Chat interface: Data Onboarding"
+                          - generic [ref=f11e1891]:
+                            - generic [ref=f11e1893]:
+                              - img [ref=f11e1896]
+                              - heading "Data Onboarding" [level=3] [ref=f11e1901]
+                            - button "Preview" [ref=f11e1903]:
+                              - img [ref=f11e1905]
+                        - generic [ref=f11e1909]:
+                          - generic [ref=f11e1910]: "Chat interface:"
+                          - generic [ref=f11e1913]:
+                            - heading "Data quality analysis" [level=2] [ref=f11e1914]
+                            - paragraph [ref=f11e1915]: You reviewed the data quality report. Your responses have been saved and can be viewed above.
+                            - paragraph [ref=f11e1916]:
+                              - text: ✅
+                              - strong [ref=f11e1917]: 50 fields were reviewed. 2 fields were removed in total.
+                            - paragraph [ref=f11e1918]: Do you want to proceed to Phase 3 to perform Semantic Enrichment?
+                        - generic [ref=f11e1922]:
+                          - generic [ref=f11e1923]:
+                            - radiogroup [ref=f11e1925]:
+                              - button "Related Suggestions" [pressed] [ref=f11e1926]:
+                                - generic [ref=f11e1927]: Related Suggestions
+                            - toolbar [ref=f11e1929]:
+                              - button "Provide positive feedback" [ref=f11e1930]:
+                                - img [ref=f11e1932]
+                              - button "Provide suggestions for improvement" [ref=f11e1934]:
+                                - img [ref=f11e1936]
+                          - generic [ref=f11e1940]:
+                            - 'button "Use prompt: open the data quality analysis" [ref=f11e1941]':
+                              - img [ref=f11e1943]
+                              - generic [ref=f11e1945]: open the data quality analysis
+                            - 'button "Use prompt: remove fields with greater than 50% nulls" [ref=f11e1946]':
+                              - img [ref=f11e1948]
+                              - generic [ref=f11e1950]: remove fields with greater than 50% nulls
+                    - generic [ref=f11e469]:
+                      - region "Bot message" [ref=f11e1952]:
+                        - generic [ref=f11e1954]:
+                          - generic [ref=f11e1955]: "Chat interface:"
+                          - paragraph [ref=f11e1961]: Proceed
+                      - region "Bot message" [ref=f11e1963]:
+                        - heading "Reasoning complete Completed" [level=3] [ref=f11e2045]:
+                          - button "Reasoning complete Completed" [ref=f11e2046]:
+                            - img [ref=f11e1970]
+                            - generic [ref=f11e1972]:
+                              - generic [ref=f11e2047]: Reasoning complete
+                              - img "Completed" [ref=f11e2048]
+                        - generic [ref=f11e1982]:
+                          - generic [ref=f11e1983]: "Chat interface: Data Onboarding"
+                          - generic [ref=f11e1987]:
+                            - generic [ref=f11e1989]:
+                              - img [ref=f11e1992]
+                              - heading "Data Onboarding" [level=3] [ref=f11e1997]
+                            - button "Preview" [ref=f11e1999]:
+                              - img [ref=f11e2001]
+                        - generic [ref=f11e2019]:
+                          - generic [ref=f11e2020]: "Chat interface:"
+                          - generic [ref=f11e2023]:
+                            - paragraph [ref=f11e2024]: Semantic enrichment of your dataset is now in progress. This step may take some time to complete, and the plan will resume automatically once the enrichment is finished.
+                            - paragraph [ref=f11e2025]: You will be notified as soon as the task completes and we are ready to move forward with the next phase.
+                        - generic [ref=f11e2054]:
+                          - generic [ref=f11e2055]: "Chat interface:"
+                          - generic [ref=f11e2058]:
+                            - heading "Semantic Enrichment Results" [level=3] [ref=f11e2059]
+                            - paragraph [ref=f11e2060]: Semantic enrichment ensures your data fields are clearly defined and meaningful, unlocking powerful capabilities like accurate segmentation, personalization, and AI-driven insights in Adobe Experience Platform.
+                            - separator [ref=f11e2061]
+                            - paragraph [ref=f11e2062]:
+                              - strong [ref=f11e2063]: "Summary of Results:"
+                            - list [ref=f11e2064]:
+                              - listitem [ref=f11e2065]:
+                                - strong [ref=f11e2066]: "Total Fields Analyzed:"
+                                - text: "48"
+                              - listitem [ref=f11e2067]:
+                                - strong [ref=f11e2068]: "Clear Fields:"
+                                - text: "48"
+                              - listitem [ref=f11e2069]:
+                                - strong [ref=f11e2070]: "Vague Fields:"
+                                - text: "0"
+                            - paragraph [ref=f11e2071]: Great news! All fields in your dataset have clear definitions and are ready for use. No further action is required at this time.
+                            - separator [ref=f11e2072]
+                            - paragraph [ref=f11e2073]:
+                              - strong [ref=f11e2074]: "Suggested Actions:"
+                            - list [ref=f11e2075]:
+                              - listitem [ref=f11e2076]:
+                                - strong [ref=f11e2077]: "Review Field Definitions:"
+                                - text: While no immediate improvements are needed, it's always a good practice to periodically review field definitions to ensure they remain relevant and meaningful.
+                              - listitem [ref=f11e2078]:
+                                - strong [ref=f11e2079]: "Leverage Your Data:"
+                                - text: With all fields clearly defined, you can confidently use your dataset for downstream use cases like segmentation, personalization, and advanced analytics.
+                            - paragraph [ref=f11e2080]:
+                              - text: You can review the full semantic enrichment analysis by clicking on the
+                              - strong [ref=f11e2081]: "\"review\""
+                              - text: button.
+                        - generic [ref=f11e2085]:
+                          - generic [ref=f11e2086]: "Chat interface: Semantic enrichment results for Virtual_Adhoc_Dataset_0fd6ae59-ed2c-4e07-be52-c0b5f9f6b611"
+                          - generic [ref=f11e2088]:
+                            - heading "Please review:" [level=3] [ref=f11e2090]
+                            - generic [ref=f11e2093]:
+                              - generic [ref=f11e2095]:
+                                - img [ref=f11e2098]
+                                - heading "Semantic Enrichment Proposal" [level=3] [ref=f11e2102]
+                              - button "Preview" [pressed] [ref=f11e2104]:
+                                - img [ref=f11e2106]
+                        - toolbar [ref=f11e2031]:
+                          - button "Provide positive feedback" [ref=f11e2032]:
+                            - img [ref=f11e2034]
+                          - button "Provide suggestions for improvement" [ref=f11e2036]:
+                            - img [ref=f11e2038]
+                - button "Scroll to bottom" [ref=f11e26]:
+                  - img [ref=f11e28]
+              - generic [ref=f11e33]:
+                - generic [ref=f11e795]:
+                  - generic [ref=f11e796]:
+                    - generic [ref=f11e797]:
+                      - img [ref=f11e800]
+                      - heading "Data Onboarding:" [level=3] [ref=f11e805]
+                    - generic [ref=f11e806]:
+                      - generic [ref=f11e807]: Semantic Enrichment
+                      - generic [ref=f11e808]: 3 / 5
+                  - button "Preview" [ref=f11e810]:
+                    - img [ref=f11e812]
+                - generic [ref=f11e2113]:
+                  - generic [ref=f11e2114]:
+                    - generic [ref=f11e2115]: How would you like to proceed?
+                    - generic [ref=f11e2116]: Before continuing, please review the generated output and either approve or request changes.
+                  - generic [ref=f11e2117]:
+                    - button "Cancel" [disabled] [ref=f11e2119]:
+                      - generic [ref=f11e2120]: Cancel
+                    - button "Review" [disabled] [ref=f11e2121]:
+                      - generic [ref=f11e2122]: Review
+                - generic [ref=f11e34]:
+                  - generic [ref=f11e35]:
+                    - group [ref=f11e38]:
+                      - textbox "Chat input" [ref=f11e2123]:
+                        - paragraph [ref=f11e2009]
+                    - generic [ref=f11e42]:
+                      - generic [ref=f11e43]:
+                        - button "Data & object autocomplete" [ref=f11e44]:
+                          - img [ref=f11e46]
+                        - button "Prompt library" [ref=f11e48]:
+                          - img [ref=f11e50]
+                          - generic: Prompt library
+                        - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f11e386]:
+                          - generic [ref=f11e55]:
+                            - img [ref=f11e57]
+                            - generic: Experience Platform • L817 - Summit 2026 (VA7)
+                      - button "Submit" [disabled] [ref=f11e2124]:
+                        - img [ref=f11e2126]
+                  - generic [ref=f11e68]:
+                    - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+                    - link "Please verify all generated responses." [ref=f11e69] [cursor=pointer]:
+                      - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html
+          - generic [ref=f11e2129]:
+            - generic [ref=f11e2130]:
+              - generic [ref=f11e2131]:
+                - img [ref=f11e2134]
+                - heading "Semantic Enrichment Proposal" [level=3] [ref=f11e2138]
+              - button "Close" [ref=f11e2140]:
+                - img [ref=f11e2142]
+            - generic [ref=f11e2148]:
+              - generic [ref=f11e2149]: "Expanded view: Semantic enrichment results for Virtual_Adhoc_Dataset_0fd6ae59-ed2c-4e07-be52-c0b5f9f6b611"
+              - generic [ref=f11e2152]:
+                - group [ref=f11e2156]:
+                  - img [ref=f11e2158]
+                  - searchbox "Search" [ref=f11e2160]
+                - radiogroup [ref=f11e2161]:
+                  - radio "Clear" [checked] [ref=f11e2162]:
+                    - generic [ref=f11e2163]:
+                      - generic [ref=f11e2164]: 48 fields
+                      - generic [ref=f11e2165]: Clear
+                  - radio "Vague" [ref=f11e2166]:
+                    - generic [ref=f11e2167]:
+                      - generic [ref=f11e2168]: 0 fields
+                      - generic [ref=f11e2169]: Vague
+                - generic [ref=f11e2170]:
+                  - generic [ref=f11e2171]:
+                    - generic [ref=f11e2172]:
+                      - generic [ref=f11e2173]:
+                        - img [ref=f11e2174]
+                        - generic [ref=f11e2177]: Good score
+                      - generic [ref=f11e2178]:
+                        - img [ref=f11e2179]
+                        - generic [ref=f11e2182]: Poor score
+                      - generic [ref=f11e2183]:
+                        - img [ref=f11e2184]
+                        - generic [ref=f11e2187]: Modified by user
+                    - generic [ref=f11e2188]: Click rating for explanation
+                  - grid "Semantic Enrichment Table" [ref=f11e2190]:
+                    - rowgroup [ref=f11e2191]:
+                      - row "Field Sample values Title Description":
+                        - columnheader "Field" [ref=f11e2192]:
+                          - button "Field" [ref=f11e2193]:
+                            - generic [ref=f11e2194]: Field
+                            - img [ref=f11e2195]
+                        - columnheader "Sample values" [ref=f11e2197]:
+                          - button "Sample values" [ref=f11e2198]:
+                            - generic [ref=f11e2199]: Sample values
+                            - img [ref=f11e2200]
+                        - columnheader "Title" [ref=f11e2202]:
+                          - button "Title" [ref=f11e2203]:
+                            - generic [ref=f11e2204]: Title
+                            - img [ref=f11e2205]
+                        - columnheader "Description" [ref=f11e2207]:
+                          - button "Description" [ref=f11e2208]:
+                            - generic [ref=f11e2209]: Description
+                            - img [ref=f11e2210]
+                    - rowgroup [ref=f11e2212]:
+                      - row "city_nm cust.addr.home.city_nm" [ref=f11e2213]:
+                        - rowheader "city_nm cust.addr.home.city_nm" [ref=f11e2214]:
+                          - generic [ref=f11e2216]:
+                            - generic [ref=f11e2217]: city_nm
+                            - generic [ref=f11e2218]: cust.addr.home.city_nm
+                        - gridcell "Seattle, Chicago, San Diego, Austin, Boston" [ref=f11e2219]:
+                          - generic [ref=f11e2220]: Seattle, Chicago, San Diego, Austin, Boston
+                        - gridcell "Good score Home City Name" [ref=f11e2221]:
+                          - generic [ref=f11e2226]:
+                            - button "Good score" [ref=f11e2227]:
+                              - img [ref=f11e2229]
+                            - text: Home City Name
+                        - gridcell "Good score Name of the city in the customer's home address" [ref=f11e2232]:
+                          - generic [ref=f11e2237]:
+                            - button "Good score" [ref=f11e2238]:
+                              - img [ref=f11e2240]
+                            - region "Name of the city in the customer's home address" [ref=f11e2243]
+                      - row "cntry_cd cust.addr.home.cntry_cd" [ref=f11e2244]:
+                        - rowheader "cntry_cd cust.addr.home.cntry_cd" [ref=f11e2245]:
+                          - generic [ref=f11e2247]:
+                            - generic [ref=f11e2248]: cntry_cd
+                            - generic [ref=f11e2249]: cust.addr.home.cntry_cd
+                        - gridcell "US" [ref=f11e2250]:
+                          - generic [ref=f11e2251]: US
+                        - gridcell "Good score Home Country Code" [ref=f11e2252]:
+                          - generic [ref=f11e2257]:
+                            - button "Good score" [ref=f11e2258]:
+                              - img [ref=f11e2260]
+                            - text: Home Country Code
+                        - gridcell "Good score ISO country code representing the customer's home country" [ref=f11e2263]:
+                          - generic [ref=f11e2268]:
+                            - button "Good score" [ref=f11e2269]:
+                              - img [ref=f11e2271]
+                            - region "ISO country code representing the customer's home country" [ref=f11e2274]
+                      - row "post_cd cust.addr.home.post_cd" [ref=f11e2275]:
+                        - rowheader "post_cd cust.addr.home.post_cd" [ref=f11e2276]:
+                          - generic [ref=f11e2278]:
+                            - generic [ref=f11e2279]: post_cd
+                            - generic [ref=f11e2280]: cust.addr.home.post_cd
+                        - gridcell "98109, 60601, 92101, 78701, 02108" [ref=f11e2281]:
+                          - generic [ref=f11e2282]: 98109, 60601, 92101, 78701, 02108
+                        - gridcell "Good score Home Postal Code" [ref=f11e2283]:
+                          - generic [ref=f11e2288]:
+                            - button "Good score" [ref=f11e2289]:
+                              - img [ref=f11e2291]
+                            - text: Home Postal Code
+                        - gridcell "Good score Postal or ZIP code of the customer's home address" [ref=f11e2294]:
+                          - generic [ref=f11e2299]:
+                            - button "Good score" [ref=f11e2300]:
+                              - img [ref=f11e2302]
+                            - region "Postal or ZIP code of the customer's home address" [ref=f11e2305]
+                      - row "st_prov cust.addr.home.st_prov" [ref=f11e2306]:
+                        - rowheader "st_prov cust.addr.home.st_prov" [ref=f11e2307]:
+                          - generic [ref=f11e2309]:
+                            - generic [ref=f11e2310]: st_prov
+                            - generic [ref=f11e2311]: cust.addr.home.st_prov
+                        - gridcell "CA, WA, IL, TX, MA" [ref=f11e2312]:
+                          - generic [ref=f11e2313]: CA, WA, IL, TX, MA
+                        - gridcell "Good score Home State or Province" [ref=f11e2314]:
+                          - generic [ref=f11e2319]:
+                            - button "Good score" [ref=f11e2320]:
+                              - img [ref=f11e2322]
+                            - text: Home State or Province
+                        - gridcell "Good score State or province abbreviation in the customer's home address" [ref=f11e2325]:
+                          - generic [ref=f11e2330]:
+                            - button "Good score" [ref=f11e2331]:
+                              - img [ref=f11e2333]
+                            - region "State or province abbreviation in the customer's home address" [ref=f11e2336]
+                      - row "prm_addr cust.contact.email.prm_addr" [ref=f11e2337]:
+                        - rowheader "prm_addr cust.contact.email.prm_addr" [ref=f11e2338]:
+                          - generic [ref=f11e2340]:
+                            - generic [ref=f11e2341]: prm_addr
+                            - generic [ref=f11e2342]: cust.contact.email.prm_addr
+                        - gridcell "maya.reed484@examplemail.com, sofia.singh3330@examplemail.com, zoe.hall343@examplemail.com, priya.price3507@examplemail.com, anika.chen3660@examplemail.com" [ref=f11e2343]:
+                          - generic [ref=f11e2344]: maya.reed484@examplemail.com, sofia.singh3330@examplemail.com, zoe.hall343@examplemail.com, priya.price3507@examplemail.com, anika.chen3660@examplemail.com
+                        - gridcell "Good score Primary Email Address" [ref=f11e2345]:
+                          - generic [ref=f11e2350]:
+                            - button "Good score" [ref=f11e2351]:
+                              - img [ref=f11e2353]
+                            - text: Primary Email Address
+                        - gridcell "Good score Customer's primary email address used for communication" [ref=f11e2356]:
+                          - generic [ref=f11e2361]:
+                            - button "Good score" [ref=f11e2362]:
+                              - img [ref=f11e2364]
+                            - region "Customer's primary email address used for communication" [ref=f11e2367]
+                      - row "prm_stat cust.contact.email.prm_stat" [ref=f11e2368]:
+                        - rowheader "prm_stat cust.contact.email.prm_stat" [ref=f11e2369]:
+                          - generic [ref=f11e2371]:
+                            - generic [ref=f11e2372]: prm_stat
+                            - generic [ref=f11e2373]: cust.contact.email.prm_stat
+                        - gridcell "verified, unverified" [ref=f11e2374]:
+                          - generic [ref=f11e2375]: verified, unverified
+                        - gridcell "Good score Primary Email Verification Status" [ref=f11e2376]:
+                          - generic [ref=f11e2381]:
+                            - button "Good score" [ref=f11e2382]:
+                              - img [ref=f11e2384]
+                            - text: Primary Email Verification Status
+                        - gridcell "Good score Indicates whether the customer's primary email address has been verified or remains unverified" [ref=f11e2387]:
+                          - generic [ref=f11e2392]:
+                            - button "Good score" [ref=f11e2393]:
+                              - img [ref=f11e2395]
+                            - region "Indicates whether the customer's primary email address has been verified or remains unverified" [ref=f11e2398]
+                      - row "ph_no cust.contact.mob.ph_no" [ref=f11e2399]:
+                        - rowheader "ph_no cust.contact.mob.ph_no" [ref=f11e2400]:
+                          - generic [ref=f11e2402]:
+                            - generic [ref=f11e2403]: ph_no
+                            - generic [ref=f11e2404]: cust.contact.mob.ph_no
+                        - gridcell "+1-480-555-3984, +1-480-555-4824, +1-480-555-1682, +1-480-555-4636, +1-480-555-3227" [ref=f11e2405]:
+                          - generic [ref=f11e2406]: +1-480-555-3984, +1-480-555-4824, +1-480-555-1682, +1-480-555-4636, +1-480-555-3227
+                        - gridcell "Good score Mobile Phone Number" [ref=f11e2407]:
+                          - generic [ref=f11e2412]:
+                            - button "Good score" [ref=f11e2413]:
+                              - img [ref=f11e2415]
+                            - text: Mobile Phone Number
+                        - gridcell "Good score Customer's mobile phone number used for contact and communication purposes" [ref=f11e2418]:
+                          - generic [ref=f11e2423]:
+                            - button "Good score" [ref=f11e2424]:
+                              - img [ref=f11e2426]
+                            - region "Customer's mobile phone number used for contact and communication purposes" [ref=f11e2429]
+                      - row "stat cust.contact.mob.stat" [ref=f11e2430]:
+                        - rowheader "stat cust.contact.mob.stat" [ref=f11e2431]:
+                          - generic [ref=f11e2433]:
+                            - generic [ref=f11e2434]: stat
+                            - generic [ref=f11e2435]: cust.contact.mob.stat
+                        - gridcell "verified, unverified" [ref=f11e2436]:
+                          - generic [ref=f11e2437]: verified, unverified
+                        - gridcell "Good score Mobile Phone Verification Status" [ref=f11e2438]:
+                          - generic [ref=f11e2443]:
+                            - button "Good score" [ref=f11e2444]:
+                              - img [ref=f11e2446]
+                            - text: Mobile Phone Verification Status
+                        - gridcell "Good score Indicates whether the customer's mobile phone number has been verified or remains unverified" [ref=f11e2449]:
+                          - generic [ref=f11e2454]:
+                            - button "Good score" [ref=f11e2455]:
+                              - img [ref=f11e2457]
+                            - region "Indicates whether the customer's mobile phone number has been verified or remains unverified" [ref=f11e2460]
+                      - row "heat_band cust.eng.heat_band" [ref=f11e2461]:
+                        - rowheader "heat_band cust.eng.heat_band" [ref=f11e2462]:
+                          - generic [ref=f11e2464]:
+                            - generic [ref=f11e2465]: heat_band
+                            - generic [ref=f11e2466]: cust.eng.heat_band
+                        - gridcell "warm, hot, cold" [ref=f11e2467]:
+                          - generic [ref=f11e2468]: warm, hot, cold
+                        - gridcell "Good score Engagement Heat Band" [ref=f11e2469]:
+                          - generic [ref=f11e2474]:
+                            - button "Good score" [ref=f11e2475]:
+                              - img [ref=f11e2477]
+                            - text: Engagement Heat Band
+                        - gridcell "Good score Categorization of customer engagement level into warm, hot, or cold segments to prioritize marketing or service efforts" [ref=f11e2480]:
+                          - generic [ref=f11e2485]:
+                            - button "Good score" [ref=f11e2486]:
+                              - img [ref=f11e2488]
+                            - region "Categorization of customer engagement level into warm, hot, or cold segments to prioritize marketing or service efforts" [ref=f11e2491]
+                      - row "churn_lvl cust.life.churn_lvl" [ref=f11e2492]:
+                        - rowheader "churn_lvl cust.life.churn_lvl" [ref=f11e2493]:
+                          - generic [ref=f11e2495]:
+                            - generic [ref=f11e2496]: churn_lvl
+                            - generic [ref=f11e2497]: cust.life.churn_lvl
+                        - gridcell "low, high, medium" [ref=f11e2498]:
+                          - generic [ref=f11e2499]: low, high, medium
+                        - gridcell "Good score Customer Churn Level" [ref=f11e2500]:
+                          - generic [ref=f11e2505]:
+                            - button "Good score" [ref=f11e2506]:
+                              - img [ref=f11e2508]
+                            - text: Customer Churn Level
+                        - gridcell "Good score Assessment of the likelihood of a customer discontinuing service, categorized as low, medium, or high churn risk" [ref=f11e2511]:
+                          - generic [ref=f11e2516]:
+                            - button "Good score" [ref=f11e2517]:
+                              - img [ref=f11e2519]
+                            - region "Assessment of the likelihood of a customer discontinuing service, categorized as low, medium, or high churn risk" [ref=f11e2522]
+                      - row "days_no_buy cust.life.days_no_buy" [ref=f11e2523]:
+                        - rowheader "days_no_buy cust.life.days_no_buy" [ref=f11e2524]:
+                          - generic [ref=f11e2526]:
+                            - generic [ref=f11e2527]: days_no_buy
+                            - generic [ref=f11e2528]: cust.life.days_no_buy
+                        - gridcell [ref=f11e2529]
+                        - gridcell "Good score Days Since Last Purchase" [ref=f11e2531]:
+                          - generic [ref=f11e2536]:
+                            - button "Good score" [ref=f11e2537]:
+                              - img [ref=f11e2539]
+                            - text: Days Since Last Purchase
+                        - gridcell "Good score Number of days elapsed since the customer last made a purchase" [ref=f11e2542]:
+                          - generic [ref=f11e2547]:
+                            - button "Good score" [ref=f11e2548]:
+                              - img [ref=f11e2550]
+                            - region "Number of days elapsed since the customer last made a purchase" [ref=f11e2553]
+                      - row "days_no_visit cust.life.days_no_visit" [ref=f11e2554]:
+                        - rowheader "days_no_visit cust.life.days_no_visit" [ref=f11e2555]:
+                          - generic [ref=f11e2557]:
+                            - generic [ref=f11e2558]: days_no_visit
+                            - generic [ref=f11e2559]: cust.life.days_no_visit
+                        - gridcell [ref=f11e2560]
+                        - gridcell "Good score Days Since Last Visit" [ref=f11e2562]:
+                          - generic [ref=f11e2567]:
+                            - button "Good score" [ref=f11e2568]:
+                              - img [ref=f11e2570]
+                            - text: Days Since Last Visit
+                        - gridcell "Good score Number of days elapsed since the customer last visited or engaged with the service" [ref=f11e2573]:
+                          - generic [ref=f11e2578]:
+                            - button "Good score" [ref=f11e2579]:
+                              - img [ref=f11e2581]
+                            - region "Number of days elapsed since the customer last visited or engaged with the service" [ref=f11e2584]
+                      - row "last_act_ts cust.life.last_act_ts" [ref=f11e2585]:
+                        - rowheader "last_act_ts cust.life.last_act_ts" [ref=f11e2586]:
+                          - generic [ref=f11e2588]:
+                            - generic [ref=f11e2589]: last_act_ts
+                            - generic [ref=f11e2590]: cust.life.last_act_ts
+                        - gridcell "2026-03-25T19:52:00, 2026-03-25T12:51:00, 2026-03-26T10:11:00, 2026-03-26T01:48:00, 2026-03-26T08:44:00" [ref=f11e2591]:
+                          - generic [ref=f11e2592]: 2026-03-25T19:52:00, 2026-03-25T12:51:00, 2026-03-26T10:11:00, 2026-03-26T01:48:00, 2026-03-26T08:44:00
+                        - gridcell "Good score Last Activity Timestamp" [ref=f11e2593]:
+                          - generic [ref=f11e2598]:
+                            - button "Good score" [ref=f11e2599]:
+                              - img [ref=f11e2601]
+                            - text: Last Activity Timestamp
+                        - gridcell "Good score Date and time of the customer's most recent activity or interaction" [ref=f11e2604]:
+                          - generic [ref=f11e2609]:
+                            - button "Good score" [ref=f11e2610]:
+                              - img [ref=f11e2612]
+                            - region "Date and time of the customer's most recent activity or interaction" [ref=f11e2615]
+                      - row "last_buy_dt cust.life.last_buy_dt" [ref=f11e2616]:
+                        - rowheader "last_buy_dt cust.life.last_buy_dt" [ref=f11e2617]:
+                          - generic [ref=f11e2619]:
+                            - generic [ref=f11e2620]: last_buy_dt
+                            - generic [ref=f11e2621]: cust.life.last_buy_dt
+                        - gridcell "2026-03-26, 2026-02-16, 2026-02-08, 2026-02-23, 2026-02-01" [ref=f11e2622]:
+                          - generic [ref=f11e2623]: 2026-03-26, 2026-02-16, 2026-02-08, 2026-02-23, 2026-02-01
+                        - gridcell "Good score Last Purchase Date" [ref=f11e2624]:
+                          - generic [ref=f11e2629]:
+                            - button "Good score" [ref=f11e2630]:
+                              - img [ref=f11e2632]
+                            - text: Last Purchase Date
+                        - gridcell "Good score Date when the customer last completed a purchase" [ref=f11e2635]:
+                          - generic [ref=f11e2640]:
+                            - button "Good score" [ref=f11e2641]:
+                              - img [ref=f11e2643]
+                            - region "Date when the customer last completed a purchase" [ref=f11e2646]
+                      - row "stage_cd cust.life.stage_cd" [ref=f11e2647]:
+                        - rowheader "stage_cd cust.life.stage_cd" [ref=f11e2648]:
+                          - generic [ref=f11e2650]:
+                            - generic [ref=f11e2651]: stage_cd
+                            - generic [ref=f11e2652]: cust.life.stage_cd
+                        - gridcell "active, new, lapsing, churn_risk, inactive" [ref=f11e2653]:
+                          - generic [ref=f11e2654]: active, new, lapsing, churn_risk, inactive
+                        - gridcell "Good score Customer Lifecycle Stage" [ref=f11e2655]:
+                          - generic [ref=f11e2660]:
+                            - button "Good score" [ref=f11e2661]:
+                              - img [ref=f11e2663]
+                            - text: Customer Lifecycle Stage
+                        - gridcell "Good score Current stage of the customer in their lifecycle, indicating engagement or risk status such as active, new, lapsing, churn risk, or inactive" [ref=f11e2666]:
+                          - generic [ref=f11e2671]:
+                            - button "Good score" [ref=f11e2672]:
+                              - img [ref=f11e2674]
+                            - region "Current stage of the customer in their lifecycle, indicating engagement or risk status such as active, new, lapsing, churn risk, or inactive" [ref=f11e2677]
+                      - row "join_dt cust.lty.join_dt" [ref=f11e2678]:
+                        - rowheader "join_dt cust.lty.join_dt" [ref=f11e2679]:
+                          - generic [ref=f11e2681]:
+                            - generic [ref=f11e2682]: join_dt
+                            - generic [ref=f11e2683]: cust.lty.join_dt
+                        - gridcell "2022-04-15, 2021-03-28, 2022-01-06, 2020-12-05, 2023-08-25" [ref=f11e2684]:
+                          - generic [ref=f11e2685]: 2022-04-15, 2021-03-28, 2022-01-06, 2020-12-05, 2023-08-25
+                        - gridcell "Good score Loyalty Program Join Date" [ref=f11e2686]:
+                          - generic [ref=f11e2691]:
+                            - button "Good score" [ref=f11e2692]:
+                              - img [ref=f11e2694]
+                            - text: Loyalty Program Join Date
+                        - gridcell "Good score The date when the customer enrolled in the loyalty program" [ref=f11e2697]:
+                          - generic [ref=f11e2702]:
+                            - button "Good score" [ref=f11e2703]:
+                              - img [ref=f11e2705]
+                            - region "The date when the customer enrolled in the loyalty program" [ref=f11e2708]
+                      - row "lty_id cust.lty.lty_id" [ref=f11e2709]:
+                        - rowheader "lty_id cust.lty.lty_id" [ref=f11e2710]:
+                          - generic [ref=f11e2712]:
+                            - generic [ref=f11e2713]: lty_id
+                            - generic [ref=f11e2714]: cust.lty.lty_id
+                        - gridcell "LUMA-LTY-108801, LUMA-LTY-100884, LUMA-LTY-103041, LUMA-LTY-108065, LUMA-LTY-102577" [ref=f11e2715]:
+                          - generic [ref=f11e2716]: LUMA-LTY-108801, LUMA-LTY-100884, LUMA-LTY-103041, LUMA-LTY-108065, LUMA-LTY-102577
+                        - gridcell "Good score Loyalty Program ID" [ref=f11e2717]:
+                          - generic [ref=f11e2722]:
+                            - button "Good score" [ref=f11e2723]:
+                              - img [ref=f11e2725]
+                            - text: Loyalty Program ID
+                        - gridcell "Good score Unique identifier assigned to a customer within the loyalty program" [ref=f11e2728]:
+                          - generic [ref=f11e2733]:
+                            - button "Good score" [ref=f11e2734]:
+                              - img [ref=f11e2736]
+                            - region "Unique identifier assigned to a customer within the loyalty program" [ref=f11e2739]
+            - generic [ref=f11e2743]:
+              - generic [ref=f11e2744]: Approve of changes?
+              - generic [ref=f11e2745]:
+                - button "Save" [ref=f11e2747]:
+                  - generic [ref=f11e2748]: Save
+                - button "Cancel" [ref=f11e2750]:
+                  - generic [ref=f11e2751]: Cancel

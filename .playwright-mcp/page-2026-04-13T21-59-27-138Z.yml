@@ -1,0 +1,103 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e12]:
+          - generic [ref=e13]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e14]:
+          - img [ref=e16]
+        - button "Adobe Experience Cloud" [ref=e18]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e22]:
+        - img [ref=e24]
+        - searchbox "Search" [ref=e26]
+      - generic [ref=e27]:
+        - button "Help" [ref=e28]:
+          - img [ref=e30]
+        - button "Notifications and Announcements. Has new announcement" [ref=e35]:
+          - img [ref=e39]
+        - button "Switch to another Solution" [ref=e41]:
+          - img [ref=e43]
+        - button "Profile" [ref=e53]:
+          - figure [ref=e54]:
+            - img "User Profile" [ref=e55]
+  - generic [ref=e57]:
+    - navigation "Side navigation menu" [ref=e58]:
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - link "Home" [ref=e61] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e63]
+            - text: Home
+        - listitem [ref=e65]:
+          - link "AI Assistant" [ref=e66] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e68]
+            - text: AI Assistant
+        - listitem [ref=e71]:
+          - generic [ref=e72]:
+            - heading "AI extensibility" [level=3] [ref=e73]:
+              - button "AI extensibility" [expanded] [ref=e74]:
+                - img [ref=e75]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e77]:
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Business context" [ref=e80] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e82]
+                    - text: Business context
+                - listitem [ref=e84]:
+                  - link "Integrations" [ref=e85] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e87]
+                    - text: Integrations
+    - iframe [ref=e90]:
+      - generic [ref=f2e9]:
+        - banner [ref=f2e10]:
+          - generic [ref=f2e12]:
+            - button "All conversations" [ref=f2e13]:
+              - img [ref=f2e15]
+            - generic [ref=f2e19]: New conversation
+        - generic [ref=f2e23]:
+          - generic [ref=f2e25]:
+            - log "Chat" [ref=f2e26]:
+              - generic [ref=f2e28]:
+                - region "Bot message" [ref=f2e30]:
+                  - generic [ref=f2e32]:
+                    - generic [ref=f2e33]: "Chat interface:"
+                    - paragraph [ref=f2e39]: Hi AI Assistant
+                - region "Bot message" [ref=f2e41]:
+                  - generic [ref=f2e45]:
+                    - generic [ref=f2e46]: "Chat interface:"
+                    - paragraph [ref=f2e50]: Hello! How can I assist you today? If you have questions about Adobe Experience Platform, audience management, journeys, or anything related to your campaigns, just let me know—I'm here to help!
+                  - toolbar [ref=f2e56]:
+                    - button "Provide positive feedback" [ref=f2e57]:
+                      - img [ref=f2e59]
+                    - button "Provide suggestions for improvement" [ref=f2e61]:
+                      - img [ref=f2e63]
+            - button "Scroll to bottom" [ref=f2e66]:
+              - img [ref=f2e68]
+          - generic [ref=f2e71]:
+            - generic [ref=f2e72]:
+              - group [ref=f2e75]:
+                - textbox "Chat input" [ref=f2e77]:
+                  - paragraph [ref=f2e78]
+              - generic [ref=f2e79]:
+                - generic [ref=f2e80]:
+                  - button "Data & object autocomplete" [ref=f2e81]:
+                    - img [ref=f2e83]
+                  - button "Prompt library" [ref=f2e85]:
+                    - img [ref=f2e87]
+                    - generic [ref=f2e90]: Prompt library
+                  - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f2e91]:
+                    - generic [ref=f2e92]:
+                      - img [ref=f2e94]
+                      - generic [ref=f2e98]: Experience Platform • L817 - Summit 2026 (VA7)
+                - button "Submit" [disabled] [ref=f2e100]:
+                  - img [ref=f2e102]
+            - generic [ref=f2e105]:
+              - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+              - link "Please verify all generated responses." [ref=f2e106] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html

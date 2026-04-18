@@ -1,0 +1,32 @@
+[   23824ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   27472ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   32515ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   33086ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   77548ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   84578ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   87335ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   93485ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   93646ms] [WARNING] strict mode: "items" is 2-tuple, but minItems or maxItems/additionalItems are not specified or different at path "#/properties/data/properties/https%3A~1~1ns.adobe.com~1a2a~1extensions~1adobe~1mandates~1mutation-proposal-v0/properties/availableDecisions" @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[   93696ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  125964ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  427787ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  428632ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  447973ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  448751ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  512104ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  521635ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  524873ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  553925ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  554670ms] [WARNING] strict mode: "items" is 2-tuple, but minItems or maxItems/additionalItems are not specified or different at path "#/properties/data/properties/https%3A~1~1ns.adobe.com~1a2a~1extensions~1adobe~1mandates~1mutation-proposal-v0/properties/availableDecisions" @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  554719ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  587904ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  614357ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  615065ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  629436ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  632828ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  633061ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  661071ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  700457ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  707803ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  712230ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  724023ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1

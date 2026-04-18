@@ -1,0 +1,290 @@
+- generic [ref=e17]:
+  - banner [ref=e19]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - button "Skip to main content" [ref=e126]:
+          - generic [ref=e25]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e127]:
+          - img [ref=e66]
+        - button "Adobe Experience Cloud" [ref=e128]:
+          - img
+          - generic [ref=e27]: Adobe Experience Cloud
+      - group [ref=e70]:
+        - img [ref=e72]
+        - searchbox "Search" [ref=e129]
+      - generic [ref=e28]:
+        - button "Help" [ref=e130]:
+          - img [ref=e31]
+        - button "Notifications and Announcements. Has new announcement" [ref=e131]:
+          - img [ref=e79]
+        - button "Switch to another Solution" [ref=e132]:
+          - img [ref=e42]
+        - button "Profile" [ref=e133]:
+          - figure [ref=e53]:
+            - img "User Profile" [ref=e134]
+  - generic [ref=e54]:
+    - navigation "Side navigation menu" [ref=e83]:
+      - list [ref=e84]:
+        - listitem [ref=e85]:
+          - link "Home" [ref=e86] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e88]
+            - text: Home
+        - listitem [ref=e90]:
+          - link "AI Assistant" [ref=e91] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e93]
+            - text: AI Assistant
+        - listitem [ref=e96]:
+          - generic [ref=e97]:
+            - heading "AI extensibility" [level=3] [ref=e98]:
+              - button "AI extensibility" [expanded] [ref=e99]:
+                - img [ref=e100]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e102]:
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - link "Business context" [ref=e105] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e107]
+                    - text: Business context
+                - listitem [ref=e109]:
+                  - link "Integrations" [ref=e110] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e112]
+                    - text: Integrations
+    - iframe [active] [ref=e114]:
+      - generic [ref=f1e9]:
+        - banner [ref=f1e10]:
+          - generic [ref=f1e12]:
+            - button "All conversations" [ref=f1e13]:
+              - img [ref=f1e15]
+            - generic [ref=f1e19]: New conversation
+        - generic [ref=f1e23]:
+          - generic [ref=f1e25]:
+            - log "Chat" [ref=f1e26]:
+              - generic [ref=f1e72]:
+                - generic [ref=f1e270]:
+                  - region "Bot message" [ref=f1e468]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f1e472]:
+                      - button "Reasoning complete Completed" [ref=f1e473]:
+                        - img [ref=f1e475]
+                        - generic [ref=f1e477]:
+                          - generic [ref=f1e479]: Reasoning complete
+                          - img "Completed" [ref=f1e480]
+                    - generic [ref=f1e484]:
+                      - generic [ref=f1e485]: "Chat interface:"
+                      - generic [ref=f1e488]:
+                        - paragraph [ref=f1e489]: The activation report excluding identities and a lower-than-expected activation rate most often indicates either the export dataset was disabled for profile activation or one or more batch exports experienced partial failures that excluded records from the export.
+                        - paragraph [ref=f1e490]: To narrow this down, are you seeing any of the following?
+                        - list [ref=f1e491]:
+                          - listitem [ref=f1e492]: The export dataset is marked as disabled for profile activation in the destination or dataset settings.
+                          - listitem [ref=f1e493]: Facebook export batches show failures or report partial ingestion errors in batch logs.
+                          - listitem [ref=f1e494]: Batches report success but the records expected for activation are missing from the data lake/storage.
+                    - generic [ref=f1e496]:
+                      - generic [ref=f1e497]: "Chat interface: Interactive Diagnostics"
+                      - generic [ref=f1e501]:
+                        - generic [ref=f1e503]:
+                          - img [ref=f1e506]
+                          - heading "Interactive Diagnostics" [level=3] [ref=f1e511]
+                        - button "Preview" [ref=f1e513]:
+                          - img [ref=f1e515]
+                    - toolbar [ref=f1e523]:
+                      - button "Provide positive feedback" [ref=f1e524]:
+                        - img [ref=f1e526]
+                      - button "Provide suggestions for improvement" [ref=f1e528]:
+                        - img [ref=f1e530]
+                  - region "Bot message" [ref=f1e640]:
+                    - generic [ref=f1e642]:
+                      - generic [ref=f1e643]: "Chat interface:"
+                      - paragraph [ref=f1e649]: "3"
+                  - region "Bot message" [ref=f1e652]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f1e656]:
+                      - button "Reasoning complete Completed" [ref=f1e657]:
+                        - img [ref=f1e659]
+                        - generic [ref=f1e661]:
+                          - generic [ref=f1e663]: Reasoning complete
+                          - img "Completed" [ref=f1e664]
+                    - generic [ref=f1e668]:
+                      - generic [ref=f1e669]: "Chat interface:"
+                      - generic [ref=f1e672]:
+                        - paragraph [ref=f1e673]: "Acknowledged: batches report success but the records expected for activation are missing from the data lake. This pattern most closely aligns with partial-ingestion or export-to-storage discrepancies in the batch flow."
+                        - paragraph [ref=f1e674]: To help narrow whether this is a partial ingestion issue, a downstream storage problem, or a logging mismatch, could you tell me if you're seeing any of the following?
+                        - list [ref=f1e675]:
+                          - listitem [ref=f1e676]: Batch logs show a success status but include warnings or "partial ingestion" messages.
+                          - listitem [ref=f1e677]: Error entries in batch-level logs indicating retries, timeouts, schema validation failures, or other ingestion errors.
+                          - listitem [ref=f1e678]: Exported record counts in the batch summary are significantly lower than the segment's expected count.
+                          - listitem [ref=f1e679]: Intermediate batch outputs (pre-storage) contain the expected records but the data lake files do not.
+                    - generic [ref=f1e681]:
+                      - generic [ref=f1e682]: "Chat interface: Interactive Diagnostics"
+                      - generic [ref=f1e686]:
+                        - generic [ref=f1e688]:
+                          - img [ref=f1e691]
+                          - heading "Interactive Diagnostics" [level=3] [ref=f1e696]
+                        - button "Preview" [ref=f1e698]:
+                          - img [ref=f1e700]
+                    - toolbar [ref=f1e708]:
+                      - button "Provide positive feedback" [ref=f1e709]:
+                        - img [ref=f1e711]
+                      - button "Provide suggestions for improvement" [ref=f1e713]:
+                        - img [ref=f1e715]
+                  - region "Bot message" [ref=f1e821]:
+                    - generic [ref=f1e823]:
+                      - generic [ref=f1e824]: "Chat interface:"
+                      - paragraph [ref=f1e830]: "3"
+                  - region "Bot message" [ref=f1e833]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f1e837]:
+                      - button "Reasoning complete Completed" [ref=f1e838]:
+                        - img [ref=f1e840]
+                        - generic [ref=f1e842]:
+                          - generic [ref=f1e844]: Reasoning complete
+                          - img "Completed" [ref=f1e845]
+                    - generic [ref=f1e849]:
+                      - generic [ref=f1e850]: "Chat interface:"
+                      - generic [ref=f1e853]:
+                        - paragraph [ref=f1e854]: The diagnostic will check batch-level ingestion and export behavior to determine why exported record counts are significantly lower than the segment membership, focusing on discrepancies between batch summaries and the data lake outputs and whether partial ingestion or downstream storage issues caused dropped records. The investigation will surface differences in counts, any diagnostic evidence of dropped or invalid rows, and whether export summaries or storage files diverge from expected segment outputs.
+                        - paragraph [ref=f1e855]: Please confirm to proceed with this diagnostic.
+                        - paragraph [ref=f1e856]: Investigation will take less than a minute.
+                    - generic [ref=f1e858]:
+                      - generic [ref=f1e859]: "Chat interface: Interactive Diagnostics"
+                      - generic [ref=f1e863]:
+                        - generic [ref=f1e865]:
+                          - img [ref=f1e868]
+                          - heading "Interactive Diagnostics" [level=3] [ref=f1e873]
+                        - button "Preview" [ref=f1e875]:
+                          - img [ref=f1e877]
+                    - toolbar [ref=f1e885]:
+                      - button "Provide positive feedback" [ref=f1e886]:
+                        - img [ref=f1e888]
+                      - button "Provide suggestions for improvement" [ref=f1e890]:
+                        - img [ref=f1e892]
+                  - region "Bot message" [ref=f1e1019]:
+                    - generic [ref=f1e1021]:
+                      - generic [ref=f1e1022]: "Chat interface:"
+                      - paragraph [ref=f1e1028]: "yes"
+                  - region "Bot message" [ref=f1e1031]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f1e1035]:
+                      - button "Reasoning complete Completed" [ref=f1e1036]:
+                        - img [ref=f1e1038]
+                        - generic [ref=f1e1040]:
+                          - generic [ref=f1e1042]: Reasoning complete
+                          - img "Completed" [ref=f1e1043]
+                    - generic [ref=f1e1047]:
+                      - generic [ref=f1e1048]: "Chat interface:"
+                      - generic [ref=f1e1051]:
+                        - paragraph [ref=f1e1052]: "Common causes for fewer activated profiles in a Facebook destination than in segment membership include: profile-level filters or attribute mapping errors that drop records during export; consent, opt-out, or suppression lists applied at activation; format or schema mismatches causing record rejections; Facebook-side de-duplication or matching failures (unmatched identifiers are not activated); and timing/window differences between when the segment was evaluated and when the export ran. To diagnose precisely, provide the Batch ID for the export you want investigated."
+                        - paragraph [ref=f1e1053]: The Batch ID is the unique identifier of the batch you want to access; it is typically a string such as 01K5EQ3BEDWCZSB625089BJ4BP. You can find the Batch ID in Dataset activity in the AEP UI under the export run details. Please provide the Batch ID exactly as shown so the export can be located and analyzed.
+                    - generic [ref=f1e1055]:
+                      - generic [ref=f1e1056]: "Chat interface: Interactive Diagnostics"
+                      - generic [ref=f1e1060]:
+                        - generic [ref=f1e1062]:
+                          - img [ref=f1e1065]
+                          - heading "Interactive Diagnostics" [level=3] [ref=f1e1070]
+                        - button "Preview" [ref=f1e1072]:
+                          - img [ref=f1e1074]
+                    - toolbar [ref=f1e1082]:
+                      - button "Provide positive feedback" [ref=f1e1083]:
+                        - img [ref=f1e1085]
+                      - button "Provide suggestions for improvement" [ref=f1e1087]:
+                        - img [ref=f1e1089]
+                  - region "Bot message" [ref=f1e1201]:
+                    - generic [ref=f1e1203]:
+                      - generic [ref=f1e1204]: "Chat interface:"
+                      - paragraph [ref=f1e1210]: 01K5EQ3BEDWCZSB625089BJ4BP
+                  - region "Bot message" [ref=f1e1213]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f1e1217]:
+                      - button "Reasoning complete Completed" [ref=f1e1218]:
+                        - img [ref=f1e1220]
+                        - generic [ref=f1e1222]:
+                          - generic [ref=f1e1224]: Reasoning complete
+                          - img "Completed" [ref=f1e1225]
+                    - generic [ref=f1e1229]:
+                      - generic [ref=f1e1230]: "Chat interface:"
+                      - paragraph [ref=f1e1234]: The diagnostic process has been completed; however, the issue could not be resolved. Please contact support for more help.
+                    - generic [ref=f1e1236]:
+                      - generic [ref=f1e1237]: "Chat interface: Interactive Diagnostics"
+                      - generic [ref=f1e1241]:
+                        - generic [ref=f1e1243]:
+                          - img [ref=f1e1246]
+                          - heading "Interactive Diagnostics" [level=3] [ref=f1e1251]
+                        - button "Preview" [ref=f1e1253]:
+                          - img [ref=f1e1255]
+                    - toolbar [ref=f1e1263]:
+                      - button "Provide positive feedback" [ref=f1e1264]:
+                        - img [ref=f1e1266]
+                      - button "Provide suggestions for improvement" [ref=f1e1268]:
+                        - img [ref=f1e1270]
+                  - region "Bot message" [ref=f1e1508]:
+                    - generic [ref=f1e1510]:
+                      - generic [ref=f1e1511]: "Chat interface:"
+                      - paragraph [ref=f1e1517]: create a ticket
+                  - region "Bot message" [ref=f1e1520]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f1e1524]:
+                      - button "Reasoning complete Completed" [ref=f1e1525]:
+                        - img [ref=f1e1527]
+                        - generic [ref=f1e1529]:
+                          - generic [ref=f1e1531]: Reasoning complete
+                          - img "Completed" [ref=f1e1532]
+                    - generic [ref=f1e1536]:
+                      - generic [ref=f1e1537]: "Chat interface:"
+                      - paragraph [ref=f1e1541]: AI Assistant can create a support ticket with Adobe on your behalf. Please review the ticket details and submit the request.
+                    - generic [ref=f1e1543]:
+                      - generic [ref=f1e1544]: "Chat interface: I can create a support ticket for you. Please review the details below:"
+                      - generic [ref=f1e1546]:
+                        - heading "Please review:" [level=3] [ref=f1e1548]
+                        - generic [ref=f1e1551]:
+                          - generic [ref=f1e1553]:
+                            - img [ref=f1e1556]
+                            - 'heading "Ticket preview: Export Mismatch Issue: Facebook Destination Shows Fewer Activated Profiles Than Segment Membership" [level=3] [ref=f1e1562]'
+                          - button "Preview" [disabled] [ref=f1e1564]:
+                            - img [ref=f1e1566]
+                    - toolbar [ref=f1e1574]:
+                      - button "Provide positive feedback" [ref=f1e1575]:
+                        - img [ref=f1e1577]
+                      - button "Provide suggestions for improvement" [ref=f1e1579]:
+                        - img [ref=f1e1581]
+                - generic [ref=f1e73]:
+                  - region "Bot message" [ref=f1e1584]:
+                    - generic [ref=f1e1586]:
+                      - generic [ref=f1e1587]: "Chat interface:"
+                      - paragraph [ref=f1e1593]: Approve
+                    - generic [ref=f1e1595]:
+                      - generic [ref=f1e1596]: "Chat interface:"
+                      - generic [ref=f1e1600]:
+                        - 'heading "Ticket preview: Export Mismatch Issue: Facebook Destination Shows Fewer Activated Profiles Than Segment Membership submitted" [level=3] [ref=f1e1604]'
+                        - button "Preview" [ref=f1e1606]:
+                          - img [ref=f1e1608]
+                  - region "Bot message" [ref=f1e1612]:
+                    - heading "Submitting user decision" [level=3] [ref=f1e1616]:
+                      - button "Submitting user decision" [ref=f1e1617]:
+                        - img [ref=f1e1619]
+                        - generic [ref=f1e1621]:
+                          - generic [ref=f1e1622]: Submitting user decision
+                          - progressbar "In progress" [ref=f1e1623]:
+                            - img [ref=f1e1624]
+                    - generic "Loading content" [ref=f1e1629]:
+                      - img [ref=f1e1630]
+            - button "Scroll to bottom" [ref=f1e28]:
+              - img [ref=f1e30]
+          - generic [ref=f1e36]:
+            - generic [ref=f1e37]:
+              - group [ref=f1e40]:
+                - textbox "Chat input" [ref=f1e1385]:
+                  - paragraph [ref=f1e1305]
+              - generic [ref=f1e44]:
+                - generic [ref=f1e45]:
+                  - button "Data & object autocomplete" [ref=f1e46]:
+                    - img [ref=f1e48]
+                  - button "Prompt library" [ref=f1e50]:
+                    - img [ref=f1e52]
+                    - generic [ref=f1e55]: Prompt library
+                  - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f1e56]:
+                    - generic [ref=f1e57]:
+                      - img [ref=f1e59]
+                      - generic [ref=f1e63]: Experience Platform • L817 - Summit 2026 (VA7)
+                - button "Stop" [ref=f1e1633]:
+                  - img [ref=f1e1635]
+            - generic [ref=f1e70]:
+              - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+              - link "Please verify all generated responses." [ref=f1e71] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html

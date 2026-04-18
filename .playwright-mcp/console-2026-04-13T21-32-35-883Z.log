@@ -1,0 +1,66 @@
+[      86ms] [ERROR] Connecting to 'https://bam.nr-data.net/events/1/f7ba1acff4?a=1834883827&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=22726&ck=1&ref=https://experience.adobe.com/thunderbird/solutions/Adobe-dxue-aep-ui-data-onboarding-agent' violates the following Content Security Policy directive: "connect-src 'self' https://cdn.experience.adobe.net https://cdn.experience-stage.adobe.net https://exc-unifiedcontent.experience.adobe.net https://exc-unifiedcontent.experience-qa.adobe.net https://exc-unifiedcontent.experience-stage.adobe.net https://experience-qa.adobe.com https://experience-stage.adobe.com https://experience.adobe.com https://experience-qa.adobe.net https://experience-stage.adobe.net https://experience.adobe.net https://*.experience-stage.adobe.com https://*.experience.adobe.com https://*.adobe.io https://*.services.adobe.com https://*.adobelogin.com https://edge.adobedc.net https://p.typekit.net https://use.typekit.net https://*.aptrinsic.com *.ethos.adobe.net https://cdn.experienceleague.adobe.com". The action has been blocked. @ https://js-agent.newrelic.com/nr-spa-1216.min.js:0
+[      87ms] [ERROR] Connecting to 'https://bam.nr-data.net/jserrors/1/f7ba1acff4?a=1834883827&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=22726&ck=1&ref=https://experience.adobe.com/thunderbird/solutions/Adobe-dxue-aep-ui-data-onboarding-agent' violates the following Content Security Policy directive: "connect-src 'self' https://cdn.experience.adobe.net https://cdn.experience-stage.adobe.net https://exc-unifiedcontent.experience.adobe.net https://exc-unifiedcontent.experience-qa.adobe.net https://exc-unifiedcontent.experience-stage.adobe.net https://experience-qa.adobe.com https://experience-stage.adobe.com https://experience.adobe.com https://experience-qa.adobe.net https://experience-stage.adobe.net https://experience.adobe.net https://*.experience-stage.adobe.com https://*.experience.adobe.com https://*.adobe.io https://*.services.adobe.com https://*.adobelogin.com https://edge.adobedc.net https://p.typekit.net https://use.typekit.net https://*.aptrinsic.com *.ethos.adobe.net https://cdn.experienceleague.adobe.com". The action has been blocked. @ https://js-agent.newrelic.com/nr-spa-1216.min.js:0
+[      87ms] [ERROR] Connecting to 'https://bam.nr-data.net/resources/1/f7ba1acff4?a=1834883827&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=22726&ck=1&ref=https://experience.adobe.com/thunderbird/solutions/Adobe-dxue-aep-ui-data-onboarding-agent&st=1776115933243' violates the following Content Security Policy directive: "connect-src 'self' https://cdn.experience.adobe.net https://cdn.experience-stage.adobe.net https://exc-unifiedcontent.experience.adobe.net https://exc-unifiedcontent.experience-qa.adobe.net https://exc-unifiedcontent.experience-stage.adobe.net https://experience-qa.adobe.com https://experience-stage.adobe.com https://experience.adobe.com https://experience-qa.adobe.net https://experience-stage.adobe.net https://experience.adobe.net https://*.experience-stage.adobe.com https://*.experience.adobe.com https://*.adobe.io https://*.services.adobe.com https://*.adobelogin.com https://edge.adobedc.net https://p.typekit.net https://use.typekit.net https://*.aptrinsic.com *.ethos.adobe.net https://cdn.experienceleague.adobe.com". The action has been blocked. @ https://js-agent.newrelic.com/nr-spa-1216.min.js:0
+[      87ms] [ERROR] Connecting to 'https://bam.nr-data.net/events/1/f7ba1acff4?a=1834883827&sa=1&v=1216.487a282&t=Unnamed%20Transaction&rst=22727&ck=1&ref=https://experience.adobe.com/thunderbird/solutions/Adobe-dxue-aep-ui-data-onboarding-agent' violates the following Content Security Policy directive: "connect-src 'self' https://cdn.experience.adobe.net https://cdn.experience-stage.adobe.net https://exc-unifiedcontent.experience.adobe.net https://exc-unifiedcontent.experience-qa.adobe.net https://exc-unifiedcontent.experience-stage.adobe.net https://experience-qa.adobe.com https://experience-stage.adobe.com https://experience.adobe.com https://experience-qa.adobe.net https://experience-stage.adobe.net https://experience.adobe.net https://*.experience-stage.adobe.com https://*.experience.adobe.com https://*.adobe.io https://*.services.adobe.com https://*.adobelogin.com https://edge.adobedc.net https://p.typekit.net https://use.typekit.net https://*.aptrinsic.com *.ethos.adobe.net https://cdn.experienceleague.adobe.com". The action has been blocked. @ https://js-agent.newrelic.com/nr-spa-1216.min.js:0
+[     179ms] Error: Minified React error #327; visit https://reactjs.org/docs/error-decoder.html?invariant=327 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at aY (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:178729)
+    at https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:136484
+    at b (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:214690)
+    at ot (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:136258)
+    at oo (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:136430)
+    at or (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:136365)
+    at en (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:214100)
+    at U.port1.onmessage (https://cdn.experience.adobe.net/assets/react.cea67d57.js:1:212854)
+[     180ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'firstChild')
+    at get (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/5080.b0a1eb7c0215bbfed4b1.js:1:72954)
+    at nG (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:122469)
+    at nV (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:122716)
+    at a5 (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:192921)
+    at b (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:214689)
+    at ot (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:136257)
+    at a9 (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:189329)
+    at aY (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:179069)
+    at <anonymous> (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:136483)
+    at b (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:214689)
+    at ot (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:136257)
+    at oo (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:136429)
+    at or (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:136364)
+    at aW (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:176188)
+    at enqueueSetState (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:140324)
+    at W.setState (https://cdn.experience.adobe.net/assets/react.cea67d57.js:0:6391)
+    at u (https://cdn.experience.adobe.net/assets/main.f96e70ca.js:0:33729)
+    at f (https://cdn.experience.adobe.net/assets/main.f96e70ca.js:0:36292)
+[     182ms] TypeError: d.getConfiguration is not a function
+    at __nr_require.loader (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:34340)
+    at r (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:118)
+    at __nr_require.1 (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:293)
+    at https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:310
+[     917ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7:0
+[     936ms] [LOG] Error getDataviewsFromAPI: ApiError: [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"}
+    at o (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:418315)
+    at async doHandle (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255503)
+    at async r (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:417726)
+    at async f (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255161)
+    at async N (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1258968)
+    at async Object.current (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1274289)
+    at async t (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1549976) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[     936ms] [WARNING] Dataviews not available: 401 [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"} @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    1187ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7:0
+[    1206ms] [LOG] Error getDataviewsFromAPI: ApiError: [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"}
+    at o (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:418315)
+    at async doHandle (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255503)
+    at async r (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:417726)
+    at async f (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255161)
+    at async N (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1258968)
+    at async Object.<anonymous> (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1274289)
+    at async n (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1549586) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    1206ms] [WARNING] Dataviews not available: 401 [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"} @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    1653ms] [WARNING] strict mode: "items" is 2-tuple, but minItems or maxItems/additionalItems are not specified or different at path "#/properties/data/properties/https%3A~1~1ns.adobe.com~1a2a~1extensions~1adobe~1mandates~1mutation-proposal-v0/properties/availableDecisions" @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[    1660ms] [WARNING] strict mode: "items" is 2-tuple, but minItems or maxItems/additionalItems are not specified or different at path "#/properties/data/properties/https%3A~1~1ns.adobe.com~1a2a~1extensions~1adobe~1mandates~1mutation-proposal-v0/properties/availableDecisions" @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[    1669ms] [WARNING] strict mode: "items" is 2-tuple, but minItems or maxItems/additionalItems are not specified or different at path "#/properties/data/properties/https%3A~1~1ns.adobe.com~1a2a~1extensions~1adobe~1mandates~1mutation-proposal-v0/properties/availableDecisions" @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[    1843ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[    3852ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   97326ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  100641ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  103156ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  122806ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1

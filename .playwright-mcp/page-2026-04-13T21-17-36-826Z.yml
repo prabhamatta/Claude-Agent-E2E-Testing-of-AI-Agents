@@ -1,0 +1,355 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button [ref=e91]:
+          - generic [ref=e13]: Skip to main content
+        - button [pressed] [ref=e92]:
+          - img [ref=e16]
+        - button [ref=e93]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e22]:
+        - img [ref=e24]
+        - searchbox [ref=e94]
+      - generic [ref=e27]:
+        - button [ref=e95]:
+          - img [ref=e30]
+        - button [ref=e96]:
+          - img [ref=e39]
+        - button [ref=e97]:
+          - img [ref=e43]
+        - button [ref=e98]:
+          - figure [ref=e54]:
+            - img [ref=e99]
+  - generic [ref=e57]:
+    - navigation "Side navigation menu" [ref=e58]:
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - link "Home" [ref=e61] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e63]
+            - text: Home
+        - listitem [ref=e65]:
+          - link "AI Assistant" [ref=e66] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e68]
+            - text: AI Assistant
+        - listitem [ref=e71]:
+          - generic [ref=e72]:
+            - heading "AI extensibility" [level=3] [ref=e73]:
+              - button "AI extensibility" [expanded] [ref=e74]:
+                - img [ref=e75]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e77]:
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Business context" [ref=e80] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e82]
+                    - text: Business context
+                - listitem [ref=e84]:
+                  - link "Integrations" [ref=e85] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e87]
+                    - text: Integrations
+    - iframe [active] [ref=e90]:
+      - generic [ref=f11e1]:
+        - generic [ref=f11e9]:
+          - banner [ref=f11e10]:
+            - generic [ref=f11e12]:
+              - button "All conversations" [ref=f11e13]:
+                - img [ref=f11e15]
+              - generic [ref=f11e19]: AI Assistant
+          - generic [ref=f11e23]:
+            - generic:
+              - generic:
+                - log "Chat" [ref=f11e24]
+                - button "Scroll to bottom" [ref=f11e26]:
+                  - img [ref=f11e28]
+            - generic [ref=f11e32]: Welcome, Seat 02
+            - generic [ref=f11e34]:
+              - generic [ref=f11e35]:
+                - group [ref=f11e38]:
+                  - generic [ref=f11e39]:
+                    - textbox "Chat input" [ref=f11e40]:
+                      - paragraph [ref=f11e41]
+                    - generic: Ask AI Assistant anything
+                - generic [ref=f11e42]:
+                  - generic [ref=f11e43]:
+                    - button "Data & object autocomplete" [ref=f11e44]:
+                      - img [ref=f11e46]
+                    - button "Prompt library" [ref=f11e48]:
+                      - img [ref=f11e50]
+                      - generic [ref=f11e53]: Prompt library
+                    - button "Sales Qualifier • L817 - Summit 2026 (VA7)" [expanded] [ref=f11e54]:
+                      - generic [ref=f11e55]:
+                        - img [ref=f11e57]
+                        - generic [ref=f11e61]: Sales Qualifier • L817 - Summit 2026 (VA7)
+                  - button "Submit" [disabled] [ref=f11e63]:
+                    - img [ref=f11e65]
+              - generic [ref=f11e68]:
+                - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+                - link "Please verify all generated responses." [ref=f11e69] [cursor=pointer]:
+                  - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html
+            - generic [ref=f11e70]:
+              - generic [ref=f11e72]:
+                - generic [ref=f11e73]: Suggested prompts
+                - button "View all prompts" [ref=f11e74]:
+                  - generic [ref=f11e75]: View all prompts
+              - grid "Card view" [ref=f11e78]:
+                - row "A user cannot access authoring environment. What should I verify?" [ref=f11e79]:
+                  - gridcell "A user cannot access authoring environment. What should I verify? General Learn Show all (3)" [ref=f11e80]:
+                    - generic [ref=f11e82]:
+                      - generic [ref=f11e84]: A user cannot access authoring environment. What should I verify?
+                      - list [ref=f11e85]:
+                        - listitem [ref=f11e86]:
+                          - generic [ref=f11e88]: General
+                        - listitem [ref=f11e89]:
+                          - generic [ref=f11e91]: Learn
+                        - listitem [ref=f11e92]:
+                          - button "Show all (3)" [ref=f11e93]:
+                            - generic [ref=f11e94]: "+1"
+                - row "Analyze my failed pipeline called ' [pipeline name] '" [ref=f11e95]:
+                  - gridcell "Analyze my failed pipeline called ' [pipeline name] ' Development Show all (3)" [ref=f11e96]:
+                    - generic [ref=f11e98]:
+                      - generic [ref=f11e100]:
+                        - text: Analyze my failed pipeline called '
+                        - generic [ref=f11e101]: "[pipeline name]"
+                        - text: "'"
+                      - list [ref=f11e102]:
+                        - listitem [ref=f11e103]:
+                          - generic [ref=f11e105]: Development
+                        - listitem [ref=f11e106]:
+                          - button "Show all (3)" [ref=f11e107]:
+                            - generic [ref=f11e108]: "+2"
+                - row "Analyze my pipeline execution ID [execution ID]" [ref=f11e109]:
+                  - gridcell "Analyze my pipeline execution ID [execution ID] Development Show all (3)" [ref=f11e110]:
+                    - generic [ref=f11e112]:
+                      - generic [ref=f11e114]:
+                        - text: Analyze my pipeline execution ID
+                        - generic [ref=f11e115]: "[execution ID]"
+                      - list [ref=f11e116]:
+                        - listitem [ref=f11e117]:
+                          - generic [ref=f11e119]: Development
+                        - listitem [ref=f11e120]:
+                          - button "Show all (3)" [ref=f11e121]:
+                            - generic [ref=f11e122]: "+2"
+                - row "are there any pngs in folder [folder name]?" [ref=f11e123]:
+                  - gridcell "are there any pngs in folder [folder name] ? Content Discovery Find Show all (4)" [ref=f11e124]:
+                    - generic [ref=f11e126]:
+                      - generic [ref=f11e128]:
+                        - text: are there any pngs in folder
+                        - generic [ref=f11e129]: "[folder name]"
+                        - text: "?"
+                      - list [ref=f11e130]:
+                        - listitem [ref=f11e131]:
+                          - generic [ref=f11e133]: Content
+                        - listitem [ref=f11e134]:
+                          - generic [ref=f11e136]: Discovery
+                        - listitem [ref=f11e137]:
+                          - generic [ref=f11e139]: Find
+                        - listitem [ref=f11e140]:
+                          - button "Show all (4)" [ref=f11e141]:
+                            - generic [ref=f11e142]: "+1"
+                - row "Are there audience segment conflicts in +[journey]" [ref=f11e143]:
+                  - gridcell "Are there audience segment conflicts in +[journey] Journeys Analyze Show all (3)" [ref=f11e144]:
+                    - generic [ref=f11e146]:
+                      - generic [ref=f11e148]:
+                        - text: Are there audience segment conflicts in
+                        - generic [ref=f11e149]: +[journey]
+                      - list [ref=f11e150]:
+                        - listitem [ref=f11e151]:
+                          - generic [ref=f11e153]: Journeys
+                        - listitem [ref=f11e154]:
+                          - generic [ref=f11e156]: Analyze
+                        - listitem [ref=f11e157]:
+                          - button "Show all (3)" [ref=f11e158]:
+                            - generic [ref=f11e159]: "+1"
+                - row "Create a journey for +[audience]. Send a message using [channel] letting the user know about new products available." [ref=f11e160]:
+                  - gridcell "Create a journey for +[audience] . Send a message using [channel] letting the user know about new products available. Journeys Create Show all (3)" [ref=f11e161]:
+                    - generic [ref=f11e163]:
+                      - generic [ref=f11e165]:
+                        - text: Create a journey for
+                        - generic [ref=f11e166]: +[audience]
+                        - text: . Send a message using
+                        - generic [ref=f11e167]: "[channel]"
+                        - text: letting the user know about new products available.
+                      - list [ref=f11e168]:
+                        - listitem [ref=f11e169]:
+                          - generic [ref=f11e171]: Journeys
+                        - listitem [ref=f11e172]:
+                          - generic [ref=f11e174]: Create
+                        - listitem [ref=f11e175]:
+                          - button "Show all (3)" [ref=f11e176]:
+                            - generic [ref=f11e177]: "+1"
+                - row "Create a journey triggered when a new user is registered. Send a welcome message using [channel]. Wait 2 days and check for a reaction." [ref=f11e178]:
+                  - gridcell "Create a journey triggered when a new user is registered. Send a welcome message using [channel] . Wait 2 days and check for a reaction. Journeys Create Show all (3)" [ref=f11e179]:
+                    - generic [ref=f11e181]:
+                      - generic "Create a journey triggered when a new user is registered. Send a welcome message using [channel]. Wait 2 days and check for a reaction." [ref=f11e183]:
+                        - text: Create a journey triggered when a new user is registered. Send a welcome message using
+                        - generic [ref=f11e184]: "[channel]"
+                        - text: . Wait 2 days and check for a reaction.
+                      - list [ref=f11e185]:
+                        - listitem [ref=f11e186]:
+                          - generic [ref=f11e188]: Journeys
+                        - listitem [ref=f11e189]:
+                          - generic [ref=f11e191]: Create
+                        - listitem [ref=f11e192]:
+                          - button "Show all (3)" [ref=f11e193]:
+                            - generic [ref=f11e194]: "+1"
+                - row "Create a journey triggered when the game score reaches 50 points. Target +[audience] with a promotional deal for a food or drink discount." [ref=f11e195]:
+                  - gridcell "Create a journey triggered when the game score reaches 50 points. Target +[audience] with a promotional deal for a food or drink discount. Journeys Create Show all (3)" [ref=f11e196]:
+                    - generic [ref=f11e198]:
+                      - generic "Create a journey triggered when the game score reaches 50 points. Target +[audience] with a promotional deal for a food or drink discount." [ref=f11e200]:
+                        - text: Create a journey triggered when the game score reaches 50 points. Target
+                        - generic [ref=f11e201]: +[audience]
+                        - text: with a promotional deal for a food or drink discount.
+                      - list [ref=f11e202]:
+                        - listitem [ref=f11e203]:
+                          - generic [ref=f11e205]: Journeys
+                        - listitem [ref=f11e206]:
+                          - generic [ref=f11e208]: Create
+                        - listitem [ref=f11e209]:
+                          - button "Show all (3)" [ref=f11e210]:
+                            - generic [ref=f11e211]: "+1"
+                - row "Create a journey triggered when users complete a purchase. Send a message confirmation using [channel]" [ref=f11e212]:
+                  - gridcell "Create a journey triggered when users complete a purchase. Send a message confirmation using [channel] Journeys Create Show all (3)" [ref=f11e213]:
+                    - generic [ref=f11e215]:
+                      - generic [ref=f11e217]:
+                        - text: Create a journey triggered when users complete a purchase. Send a message confirmation using
+                        - generic [ref=f11e218]: "[channel]"
+                      - list [ref=f11e219]:
+                        - listitem [ref=f11e220]:
+                          - generic [ref=f11e222]: Journeys
+                        - listitem [ref=f11e223]:
+                          - generic [ref=f11e225]: Create
+                        - listitem [ref=f11e226]:
+                          - button "Show all (3)" [ref=f11e227]:
+                            - generic [ref=f11e228]: "+1"
+                - row "Create an audience for [product status] who [performed a behavior] in the last [timeframe]" [ref=f11e229]:
+                  - gridcell "Create an audience for [product status] who [performed a behavior] in the last [timeframe] Audiences Create Show all (4)" [ref=f11e230]:
+                    - generic [ref=f11e232]:
+                      - generic [ref=f11e234]:
+                        - text: Create an audience for
+                        - generic [ref=f11e235]: "[product status]"
+                        - text: who
+                        - generic [ref=f11e236]: "[performed a behavior]"
+                        - text: in the last
+                        - generic [ref=f11e237]: "[timeframe]"
+                      - list [ref=f11e238]:
+                        - listitem [ref=f11e239]:
+                          - generic [ref=f11e241]: Audiences
+                        - listitem [ref=f11e242]:
+                          - generic [ref=f11e244]: Create
+                        - listitem [ref=f11e245]:
+                          - button "Show all (4)" [ref=f11e246]:
+                            - generic [ref=f11e247]: "+2"
+                - row "find approved assets created by [email id] in last [timeframe] in [folder name] folder" [ref=f11e248]:
+                  - gridcell "find approved assets created by [email id] in last [timeframe] in [folder name] folder Discovery Content Find Show all (4)" [ref=f11e249]:
+                    - generic [ref=f11e251]:
+                      - generic [ref=f11e253]:
+                        - text: find approved assets created by
+                        - generic [ref=f11e254]: "[email id]"
+                        - text: in last
+                        - generic [ref=f11e255]: "[timeframe]"
+                        - text: in
+                        - generic [ref=f11e256]: "[folder name]"
+                        - text: folder
+                      - list [ref=f11e257]:
+                        - listitem [ref=f11e258]:
+                          - generic [ref=f11e260]: Discovery
+                        - listitem [ref=f11e261]:
+                          - generic [ref=f11e263]: Content
+                        - listitem [ref=f11e264]:
+                          - generic [ref=f11e266]: Find
+                        - listitem [ref=f11e267]:
+                          - button "Show all (4)" [ref=f11e268]:
+                            - generic [ref=f11e269]: "+1"
+                - row "find assets created by [email id] in last [timeframe]" [ref=f11e270]:
+                  - gridcell "find assets created by [email id] in last [timeframe] Discovery Content Find Show all (4)" [ref=f11e271]:
+                    - generic [ref=f11e273]:
+                      - generic [ref=f11e275]:
+                        - text: find assets created by
+                        - generic [ref=f11e276]: "[email id]"
+                        - text: in last
+                        - generic [ref=f11e277]: "[timeframe]"
+                      - list [ref=f11e278]:
+                        - listitem [ref=f11e279]:
+                          - generic [ref=f11e281]: Discovery
+                        - listitem [ref=f11e282]:
+                          - generic [ref=f11e284]: Content
+                        - listitem [ref=f11e285]:
+                          - generic [ref=f11e287]: Find
+                        - listitem [ref=f11e288]:
+                          - button "Show all (4)" [ref=f11e289]:
+                            - generic [ref=f11e290]: "+1"
+                - row "find assets sorted by filesize" [ref=f11e291]:
+                  - gridcell "find assets sorted by filesize Discovery Content Find Show all (4)" [ref=f11e292]:
+                    - generic [ref=f11e294]:
+                      - generic [ref=f11e296]: find assets sorted by filesize
+                      - list [ref=f11e297]:
+                        - listitem [ref=f11e298]:
+                          - generic [ref=f11e300]: Discovery
+                        - listitem [ref=f11e301]:
+                          - generic [ref=f11e303]: Content
+                        - listitem [ref=f11e304]:
+                          - generic [ref=f11e306]: Find
+                        - listitem [ref=f11e307]:
+                          - button "Show all (4)" [ref=f11e308]:
+                            - generic [ref=f11e309]: "+1"
+                - row "find assets sorted in alphabetical order" [ref=f11e310]:
+                  - gridcell "find assets sorted in alphabetical order Content Discovery Find Show all (4)" [ref=f11e311]:
+                    - generic [ref=f11e313]:
+                      - generic [ref=f11e315]: find assets sorted in alphabetical order
+                      - list [ref=f11e316]:
+                        - listitem [ref=f11e317]:
+                          - generic [ref=f11e319]: Content
+                        - listitem [ref=f11e320]:
+                          - generic [ref=f11e322]: Discovery
+                        - listitem [ref=f11e323]:
+                          - generic [ref=f11e325]: Find
+                        - listitem [ref=f11e326]:
+                          - button "Show all (4)" [ref=f11e327]:
+                            - generic [ref=f11e328]: "+1"
+                - row "find assets that have [metadata property name = value] (including custom properties for eg SKU = abc) in folder [folder name]" [ref=f11e329]:
+                  - gridcell "find assets that have [metadata property name = value] (including custom properties for eg SKU = abc) in folder [folder name] Content Discovery Find Show all (4)" [ref=f11e330]:
+                    - generic [ref=f11e332]:
+                      - generic "find assets that have [metadata property name = value] (including custom properties for eg SKU = abc) in folder [folder name]" [ref=f11e334]:
+                        - text: find assets that have
+                        - generic [ref=f11e335]: "[metadata property name = value]"
+                        - text: (including custom properties for eg SKU = abc) in folder
+                        - generic [ref=f11e336]: "[folder name]"
+                      - list [ref=f11e337]:
+                        - listitem [ref=f11e338]:
+                          - generic [ref=f11e340]: Content
+                        - listitem [ref=f11e341]:
+                          - generic [ref=f11e343]: Discovery
+                        - listitem [ref=f11e344]:
+                          - generic [ref=f11e346]: Find
+                        - listitem [ref=f11e347]:
+                          - button "Show all (4)" [ref=f11e348]:
+                            - generic [ref=f11e349]: "+1"
+        - dialog "Answer from..." [active] [ref=f11e354]:
+          - heading "Answer from..." [level=2] [ref=f11e357]
+          - generic [ref=f11e358]:
+            - paragraph [ref=f11e359]: Choose the information sources AI Assistant uses to generate responses.
+            - generic [ref=f11e360]:
+              - generic [ref=f11e361]:
+                - generic [ref=f11e362]: Documentation Source
+                - combobox "Documentation Source" [ref=f11e363]: Sales Qualifier
+                - button "Show suggestions Documentation Source" [ref=f11e364]:
+                  - img [ref=f11e365]
+              - generic [ref=f11e367]:
+                - generic [ref=f11e368]:
+                  - text: Sandbox
+                  - button "Sandbox Information" [ref=f11e370]:
+                    - img [ref=f11e372]
+                - combobox "Sandbox" [ref=f11e375]: Prod - L817 - Summit 2026 (VA7)
+                - button "Show suggestions Sandbox" [ref=f11e376]:
+                  - img [ref=f11e377]
+          - generic [ref=f11e380]:
+            - button "Cancel" [ref=f11e381]:
+              - generic [ref=f11e382]: Cancel
+            - button "Set context" [ref=f11e383]:
+              - generic [ref=f11e384]: Set context

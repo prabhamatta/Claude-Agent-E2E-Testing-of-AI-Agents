@@ -1,0 +1,180 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e12]:
+          - generic [ref=e13]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e96]:
+          - img [ref=e98]
+        - button "Adobe Experience Cloud" [ref=e18]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e91]:
+        - img [ref=e93]
+        - searchbox "Search" [ref=e95]
+      - generic [ref=e20]:
+        - button "Help" [ref=e21]:
+          - img [ref=e23]
+        - button "Notifications and Announcements. Has new announcement" [ref=e101]:
+          - img [ref=e105]
+        - button "Switch to another Solution" [ref=e32]:
+          - img [ref=e34]
+        - button "Profile" [ref=e44]:
+          - figure [ref=e45]:
+            - img "User Profile" [ref=e107]
+  - generic [ref=e47]:
+    - navigation "Side navigation menu" [ref=e109]:
+      - list [ref=e110]:
+        - listitem [ref=e111]:
+          - link "Home" [ref=e112] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e114]
+            - text: Home
+        - listitem [ref=e116]:
+          - link "AI Assistant" [ref=e117] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e119]
+            - text: AI Assistant
+        - listitem [ref=e122]:
+          - generic [ref=e123]:
+            - heading "AI extensibility" [level=3] [ref=e124]:
+              - button "AI extensibility" [expanded] [ref=e125]:
+                - img [ref=e126]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e128]:
+              - list [ref=e129]:
+                - listitem [ref=e130]:
+                  - link "Business context" [ref=e131] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e133]
+                    - text: Business context
+                - listitem [ref=e135]:
+                  - link "Integrations" [ref=e136] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e138]
+                    - text: Integrations
+    - iframe [active] [ref=e141]:
+      - generic [ref=f2e8]:
+        - generic [ref=f2e9]:
+          - banner [ref=f2e10]:
+            - generic [ref=f2e12]:
+              - button "All conversations" [ref=f2e13]:
+                - img [ref=f2e15]
+              - generic [ref=f2e19]: New conversation
+          - generic [ref=f2e23]:
+            - generic [ref=f2e220]:
+              - log "Chat" [ref=f2e24]:
+                - generic [ref=f2e221]:
+                  - generic [ref=f2e409]:
+                    - region "Bot message" [ref=f2e412]:
+                      - generic [ref=f2e414]:
+                        - generic [ref=f2e415]: "Chat interface:"
+                        - paragraph [ref=f2e421]: Help me onboard data to AEP
+                    - region "Bot message" [ref=f2e424]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f2e428]:
+                        - button "Reasoning complete Completed" [ref=f2e429]:
+                          - img [ref=f2e431]
+                          - generic [ref=f2e433]:
+                            - generic [ref=f2e435]: Reasoning complete
+                            - img "Completed" [ref=f2e436]
+                      - generic [ref=f2e440]:
+                        - generic [ref=f2e441]: "Chat interface: Data Onboarding"
+                        - generic [ref=f2e445]:
+                          - generic [ref=f2e447]:
+                            - img [ref=f2e450]
+                            - heading "Data Onboarding" [level=3] [ref=f2e455]
+                          - button "Preview" [pressed] [ref=f2e457]:
+                            - img [ref=f2e459]
+                      - generic [ref=f2e463]:
+                        - generic [ref=f2e464]: "Chat interface:"
+                        - generic [ref=f2e467]:
+                          - paragraph [ref=f2e468]: "I have created a plan to help you onboard data to Adobe Experience Platform (AEP). Here are the details:"
+                          - list [ref=f2e469]:
+                            - listitem [ref=f2e470]: Source Connection
+                            - listitem [ref=f2e471]: Data Quality Assessment
+                            - listitem [ref=f2e472]: Semantic Enrichment
+                            - listitem [ref=f2e473]: Schema Field Mapping and Schema Generation
+                            - listitem [ref=f2e474]: Data Ingestion
+                          - paragraph [ref=f2e475]: Would you like to proceed with this plan?
+                      - toolbar [ref=f2e481]:
+                        - button "Provide positive feedback" [ref=f2e482]:
+                          - img [ref=f2e484]
+                        - button "Provide suggestions for improvement" [ref=f2e486]:
+                          - img [ref=f2e488]
+                  - generic [ref=f2e222]:
+                    - region "Bot message" [ref=f2e491]:
+                      - generic [ref=f2e493]:
+                        - generic [ref=f2e494]: "Chat interface:"
+                        - paragraph [ref=f2e500]: Proceed
+                    - region "Bot message" [ref=f2e502]:
+                      - generic "Loading content" [ref=f2e504]:
+                        - img [ref=f2e505]
+              - button "Scroll to bottom" [ref=f2e26]:
+                - img [ref=f2e28]
+            - generic [ref=f2e34]:
+              - generic [ref=f2e35]:
+                - group [ref=f2e38]:
+                  - textbox "Chat input" [active] [ref=f2e404]:
+                    - paragraph [ref=f2e508]
+                - generic [ref=f2e42]:
+                  - generic [ref=f2e43]:
+                    - button "Data & object autocomplete" [ref=f2e44]:
+                      - img [ref=f2e46]
+                    - button "Prompt library" [ref=f2e48]:
+                      - img [ref=f2e50]
+                      - generic [ref=f2e53]: Prompt library
+                    - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f2e54]:
+                      - generic [ref=f2e55]:
+                        - img [ref=f2e57]
+                        - generic [ref=f2e61]: Experience Platform • L817 - Summit 2026 (VA7)
+                  - button "Stop" [ref=f2e509]:
+                    - img [ref=f2e511]
+              - generic [ref=f2e68]:
+                - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+                - link "Please verify all generated responses." [ref=f2e69] [cursor=pointer]:
+                  - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html
+        - generic [ref=f2e319]:
+          - generic [ref=f2e320]:
+            - generic [ref=f2e321]:
+              - img [ref=f2e324]
+              - heading "Data Onboarding" [level=3] [ref=f2e329]
+            - button "Close" [ref=f2e331]:
+              - img [ref=f2e333]
+          - generic [ref=f2e339]:
+            - generic [ref=f2e340]: "Expanded view: Data Onboarding"
+            - generic [ref=f2e343]:
+              - text: "Goal: Help me onboard data to AEP"
+              - generic [ref=f2e344]:
+                - generic [ref=f2e345]:
+                  - generic [ref=f2e346]:
+                    - generic "Pending" [ref=f2e347]: "1"
+                    - generic [ref=f2e348]: Source Connection
+                  - button "Collapse phase" [expanded] [ref=f2e349]:
+                    - img [ref=f2e351]
+                - generic [ref=f2e355]:
+                  - img "Pending" [ref=f2e356]
+                  - generic [ref=f2e358]: 1.1 Source File Selection and Ingestion
+              - generic [ref=f2e360]:
+                - generic [ref=f2e361]:
+                  - generic "Pending" [ref=f2e362]: "2"
+                  - generic [ref=f2e363]: Data Quality Assessment
+                - button "Expand phase" [ref=f2e364]:
+                  - img [ref=f2e366]
+              - generic [ref=f2e369]:
+                - generic [ref=f2e370]:
+                  - generic "Pending" [ref=f2e371]: "3"
+                  - generic [ref=f2e372]: Semantic Enrichment
+                - button "Expand phase" [ref=f2e373]:
+                  - img [ref=f2e375]
+              - generic [ref=f2e378]:
+                - generic [ref=f2e379]:
+                  - generic "Pending" [ref=f2e380]: "4"
+                  - generic [ref=f2e381]: Schema Field Mapping and Schema Generation
+                - button "Expand phase" [ref=f2e382]:
+                  - img [ref=f2e384]
+              - generic [ref=f2e387]:
+                - generic [ref=f2e388]:
+                  - generic "Pending" [ref=f2e389]: "5"
+                  - generic [ref=f2e390]: Data Ingestion
+                - button "Expand phase" [ref=f2e391]:
+                  - img [ref=f2e393]

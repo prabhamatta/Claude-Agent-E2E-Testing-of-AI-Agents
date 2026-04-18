@@ -1,0 +1,248 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e12]:
+          - generic [ref=e13]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e14]:
+          - img [ref=e16]
+        - button "Adobe Experience Cloud" [ref=e18]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e22]:
+        - img [ref=e24]
+        - searchbox "Search" [ref=e26]
+      - generic [ref=e27]:
+        - button "Help" [ref=e28]:
+          - img [ref=e30]
+        - button "Notifications and Announcements. Has new announcement" [ref=e35]:
+          - img [ref=e39]
+        - button "Switch to another Solution" [ref=e41]:
+          - img [ref=e43]
+        - button "Profile" [ref=e53]:
+          - figure [ref=e54]:
+            - img "User Profile" [ref=e55]
+  - generic [ref=e57]:
+    - navigation "Side navigation menu" [ref=e58]:
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - link "Home" [ref=e61] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e63]
+            - text: Home
+        - listitem [ref=e65]:
+          - link "AI Assistant" [ref=e66] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e68]
+            - text: AI Assistant
+        - listitem [ref=e71]:
+          - generic [ref=e72]:
+            - heading "AI extensibility" [level=3] [ref=e73]:
+              - button "AI extensibility" [expanded] [ref=e74]:
+                - img [ref=e75]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e77]:
+              - list [ref=e78]:
+                - listitem [ref=e79]:
+                  - link "Business context" [ref=e80] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e82]
+                    - text: Business context
+                - listitem [ref=e84]:
+                  - link "Integrations" [ref=e85] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e87]
+                    - text: Integrations
+    - iframe [active] [ref=e90]:
+      - generic [ref=f2e9]:
+        - banner [ref=f2e10]:
+          - generic [ref=f2e12]:
+            - button "All conversations" [ref=f2e13]:
+              - img [ref=f2e15]
+            - generic [ref=f2e19]: New conversation
+        - generic [ref=f2e23]:
+          - generic [ref=f2e25]:
+            - log "Chat" [ref=f2e26]:
+              - generic [ref=f2e27]:
+                - generic [ref=f2e107]:
+                  - region "Bot message" [ref=f2e110]:
+                    - generic [ref=f2e112]:
+                      - generic [ref=f2e113]: "Chat interface:"
+                      - paragraph [ref=f2e119]: Hi AI Assistant
+                  - region "Bot message" [ref=f2e122]:
+                    - generic [ref=f2e124]:
+                      - generic [ref=f2e125]: "Chat interface:"
+                      - paragraph [ref=f2e129]: Hello! How can I assist you today? If you have questions about Adobe Experience Platform, audience management, journeys, or anything related to your campaigns, just let me know—I'm here to help!
+                    - toolbar [ref=f2e135]:
+                      - button "Provide positive feedback" [ref=f2e136]:
+                        - img [ref=f2e138]
+                      - button "Provide suggestions for improvement" [ref=f2e140]:
+                        - img [ref=f2e142]
+                  - region "Bot message" [ref=f2e332]:
+                    - generic [ref=f2e334]:
+                      - generic [ref=f2e335]: "Chat interface:"
+                      - paragraph [ref=f2e341]: Help me onboard data to AEP
+                  - region "Bot message" [ref=f2e344]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f2e348]:
+                      - button "Reasoning complete Completed" [ref=f2e349]:
+                        - img [ref=f2e351]
+                        - generic [ref=f2e353]:
+                          - generic [ref=f2e355]: Reasoning complete
+                          - img "Completed" [ref=f2e356]
+                    - generic [ref=f2e360]:
+                      - generic [ref=f2e361]: "Chat interface: Data Onboarding"
+                      - generic [ref=f2e365]:
+                        - generic [ref=f2e367]:
+                          - img [ref=f2e370]
+                          - heading "Data Onboarding" [level=3] [ref=f2e375]
+                        - button "Preview" [ref=f2e377]:
+                          - img [ref=f2e379]
+                    - generic [ref=f2e383]:
+                      - generic [ref=f2e384]: "Chat interface:"
+                      - generic [ref=f2e387]:
+                        - paragraph [ref=f2e388]: "I have created a plan to help onboard your data to Adobe Experience Platform. Here are the steps involved:"
+                        - list [ref=f2e389]:
+                          - listitem [ref=f2e390]: Source Connection
+                          - listitem [ref=f2e391]: Data Quality Assessment
+                          - listitem [ref=f2e392]: Semantic Enrichment
+                          - listitem [ref=f2e393]: Schema Field Mapping and Schema Generation
+                          - listitem [ref=f2e394]: Data Ingestion
+                        - paragraph [ref=f2e395]: Would you like to proceed with this plan?
+                    - toolbar [ref=f2e401]:
+                      - button "Provide positive feedback" [ref=f2e402]:
+                        - img [ref=f2e404]
+                      - button "Provide suggestions for improvement" [ref=f2e406]:
+                        - img [ref=f2e408]
+                  - region "Bot message" [ref=f2e859]:
+                    - generic [ref=f2e861]:
+                      - generic [ref=f2e862]: "Chat interface:"
+                      - paragraph [ref=f2e868]: Proceed
+                  - region "Bot message" [ref=f2e871]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f2e875]:
+                      - button "Reasoning complete Completed" [ref=f2e876]:
+                        - img [ref=f2e878]
+                        - generic [ref=f2e880]:
+                          - generic [ref=f2e882]: Reasoning complete
+                          - img "Completed" [ref=f2e883]
+                    - generic [ref=f2e887]:
+                      - generic [ref=f2e888]: "Chat interface: Data Onboarding"
+                      - generic [ref=f2e892]:
+                        - generic [ref=f2e894]:
+                          - img [ref=f2e897]
+                          - heading "Data Onboarding" [level=3] [ref=f2e902]
+                        - button "Preview" [ref=f2e904]:
+                          - img [ref=f2e906]
+                    - generic [ref=f2e910]:
+                      - generic [ref=f2e911]: "Chat interface:"
+                      - generic [ref=f2e914]:
+                        - paragraph [ref=f2e915]: The first step of the plan is to identify the source and select a file. Please choose from the available options to proceed.
+                        - heading "How would you like to proceed?" [level=2] [ref=f2e916]
+                        - paragraph [ref=f2e917]: Before continuing, you need to make a decision. A file selection is required to move forward with the plan.
+                    - generic [ref=f2e919]:
+                      - generic [ref=f2e920]: "Chat interface: Select the source you would like to connect."
+                      - generic [ref=f2e922]:
+                        - heading "Please review:" [level=3] [ref=f2e924]
+                        - generic [ref=f2e927]:
+                          - generic [ref=f2e929]:
+                            - img [ref=f2e932]
+                            - heading "Sources Catalog" [level=3] [ref=f2e936]
+                          - button "Preview" [disabled] [ref=f2e938]:
+                            - img [ref=f2e940]
+                    - toolbar [ref=f2e948]:
+                      - button "Provide positive feedback" [ref=f2e949]:
+                        - img [ref=f2e951]
+                      - button "Provide suggestions for improvement" [ref=f2e953]:
+                        - img [ref=f2e955]
+                  - region "Bot message" [ref=f2e1076]:
+                    - generic [ref=f2e1078]:
+                      - generic [ref=f2e1079]: "Chat interface:"
+                      - paragraph [ref=f2e1085]: Approve
+                    - generic [ref=f2e1087]:
+                      - generic [ref=f2e1088]: "Chat interface:"
+                      - generic [ref=f2e1092]:
+                        - heading "Sources Catalog submitted" [level=3] [ref=f2e1096]
+                        - button "Preview" [ref=f2e1098]:
+                          - img [ref=f2e1100]
+                  - region "Bot message" [ref=f2e1105]:
+                    - heading "Reasoning complete Completed" [level=3] [ref=f2e1109]:
+                      - button "Reasoning complete Completed" [ref=f2e1110]:
+                        - img [ref=f2e1112]
+                        - generic [ref=f2e1114]:
+                          - generic [ref=f2e1116]: Reasoning complete
+                          - img "Completed" [ref=f2e1117]
+                    - generic [ref=f2e1121]:
+                      - generic [ref=f2e1122]: "Chat interface: Data Onboarding"
+                      - generic [ref=f2e1126]:
+                        - generic [ref=f2e1128]:
+                          - img [ref=f2e1131]
+                          - heading "Data Onboarding" [level=3] [ref=f2e1136]
+                        - button "Preview" [ref=f2e1138]:
+                          - img [ref=f2e1140]
+                    - generic [ref=f2e1144]:
+                      - generic [ref=f2e1145]: "Chat interface:"
+                      - generic [ref=f2e1148]:
+                        - paragraph [ref=f2e1149]: Source selection is done for data onboarding.
+                        - paragraph [ref=f2e1150]: Do you want to proceed to Phase 2 to Data Quality Assessment?
+                    - toolbar [ref=f2e1156]:
+                      - button "Provide positive feedback" [ref=f2e1157]:
+                        - img [ref=f2e1159]
+                      - button "Provide suggestions for improvement" [ref=f2e1161]:
+                        - img [ref=f2e1163]
+                - generic [ref=f2e28]:
+                  - region "Bot message" [ref=f2e1166]:
+                    - generic [ref=f2e1168]:
+                      - generic [ref=f2e1169]: "Chat interface:"
+                      - paragraph [ref=f2e1175]: Proceed
+                  - region "Bot message" [ref=f2e1177]:
+                    - heading "Calling dataonboarding_agent with input \"Analyze the data quality of the attached dataset file and generate a report\"" [level=3] [ref=f2e1191]:
+                      - button "Calling dataonboarding_agent with input \"Analyze the data quality of the attached dataset file and generate a report\"" [ref=f2e1192]:
+                        - img [ref=f2e1194]
+                        - generic [ref=f2e1196]:
+                          - generic [ref=f2e1197]: Calling dataonboarding_agent with input "Analyze the data quality of the attached dataset file and generate a report"
+                          - progressbar "In progress" [ref=f2e1198]:
+                            - img [ref=f2e1199]
+                    - generic [ref=f2e1206]:
+                      - generic [ref=f2e1207]: "Chat interface: Data Onboarding"
+                      - generic [ref=f2e1211]:
+                        - generic [ref=f2e1213]:
+                          - img [ref=f2e1216]
+                          - heading "Data Onboarding" [level=3] [ref=f2e1221]
+                        - button "Preview" [ref=f2e1223]:
+                          - img [ref=f2e1225]
+                    - generic "Loading content" [ref=f2e1179]:
+                      - img [ref=f2e1180]
+            - button "Scroll to bottom" [ref=f2e66]:
+              - img [ref=f2e68]
+          - generic [ref=f2e70]:
+            - generic [ref=f2e529]:
+              - generic [ref=f2e530]:
+                - generic [ref=f2e531]:
+                  - img [ref=f2e534]
+                  - heading "Data Onboarding:" [level=3] [ref=f2e539]
+                - generic [ref=f2e540]:
+                  - generic [ref=f2e541]: Data Quality Assessment
+                  - generic [ref=f2e542]: 2 / 5
+              - button "Preview" [ref=f2e544]:
+                - img [ref=f2e546]
+            - generic [ref=f2e71]:
+              - generic [ref=f2e72]:
+                - group [ref=f2e75]:
+                  - textbox "Chat input" [active] [ref=f2e1069]:
+                    - paragraph [ref=f2e1183]
+                - generic [ref=f2e79]:
+                  - generic [ref=f2e80]:
+                    - button "Data & object autocomplete" [ref=f2e81]:
+                      - img [ref=f2e83]
+                    - button "Prompt library" [ref=f2e85]:
+                      - img [ref=f2e87]
+                      - generic [ref=f2e90]: Prompt library
+                    - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f2e91]:
+                      - generic [ref=f2e92]:
+                        - img [ref=f2e94]
+                        - generic [ref=f2e98]: Experience Platform • L817 - Summit 2026 (VA7)
+                  - button "Stop" [ref=f2e1184]:
+                    - img [ref=f2e1186]
+              - generic [ref=f2e105]:
+                - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+                - link "Please verify all generated responses." [ref=f2e106] [cursor=pointer]:
+                  - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html

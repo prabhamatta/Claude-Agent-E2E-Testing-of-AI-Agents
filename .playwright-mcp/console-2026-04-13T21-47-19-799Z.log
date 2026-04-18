@@ -1,0 +1,48 @@
+[     954ms] TypeError: d.getConfiguration is not a function
+    at __nr_require.loader (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:34340)
+    at r (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:118)
+    at __nr_require.1 (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:293)
+    at https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:310
+[    1682ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7:0
+[    1702ms] [LOG] Error getDataviewsFromAPI: ApiError: [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"}
+    at o (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:418315)
+    at async doHandle (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255503)
+    at async r (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:417726)
+    at async f (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255161)
+    at async N (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1258968)
+    at async Object.current (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1274289)
+    at async t (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1549976) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    1703ms] [WARNING] Dataviews not available: 401 [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"} @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    2015ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7:0
+[    2105ms] [LOG] Error getDataviewsFromAPI: ApiError: [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"}
+    at o (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:418315)
+    at async doHandle (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255503)
+    at async r (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:417726)
+    at async f (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255161)
+    at async N (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1258968)
+    at async Object.<anonymous> (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1274289)
+    at async n (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1549586) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    2105ms] [WARNING] Dataviews not available: 401 [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"} @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[   19206ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   22557ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   48735ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   52417ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   56477ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   57950ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   85675ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   88936ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   90569ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   91140ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  121887ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  124902ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  126690ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  134969ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  163764ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  167347ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  168535ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  174207ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  177214ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  178949ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  183078ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  183854ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  184920ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1

@@ -1,0 +1,69 @@
+[     601ms] TypeError: d.getConfiguration is not a function
+    at __nr_require.loader (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:34340)
+    at r (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:118)
+    at __nr_require.1 (https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:293)
+    at https://experience.adobe.com/thunderbird/solutions/exc-dx-agent-ui?exc-dx-agent-ui_version=prod20260407225738:14:310
+[    1630ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7:0
+[    1648ms] [LOG] Error getDataviewsFromAPI: ApiError: [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"}
+    at o (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:418315)
+    at async doHandle (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255503)
+    at async r (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:417726)
+    at async f (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255161)
+    at async N (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1258968)
+    at async Object.<anonymous> (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1274289)
+    at async t (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1549976) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    1648ms] [WARNING] Dataviews not available: 401 [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"} @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    2129ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7:0
+[    2149ms] [LOG] Error getDataviewsFromAPI: ApiError: [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"}
+    at o (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:418315)
+    at async doHandle (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255503)
+    at async r (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:417726)
+    at async f (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1255161)
+    at async N (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1258968)
+    at async Object.<anonymous> (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1274289)
+    at async n (https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:1:1549586) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[    2149ms] [WARNING] Dataviews not available: 401 [AGENT-UI-GETDATAVIEWS] Network error: https://aep-gandalf-api.adobe.io/dataviews?page=0&region=VA7 (401) {"error":"HTTP error 401: Unauthorized"} @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/9236.c0661e4d787292ad5ce3.js:0
+[   12332ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   19044ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   33090ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   77880ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   81782ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   96770ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[   97091ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  134134ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  142791ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  162314ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  163157ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  195889ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  204819ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  233359ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  233731ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  284642ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  341910ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  349022ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  378884ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  379420ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  460062ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  465945ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  473383ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  552684ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  558349ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  568328ms] [WARNING] strict mode: "items" is 2-tuple, but minItems or maxItems/additionalItems are not specified or different at path "#/properties/data/properties/https%3A~1~1ns.adobe.com~1a2a~1extensions~1adobe~1mandates~1mutation-proposal-v0/properties/availableDecisions" @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  568388ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  603219ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  644646ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  645726ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  655208ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1
+[  668550ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/0/properties/xColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668551ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/0/properties/yColumns/items/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668551ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/1/properties/xColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668551ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/1/properties/yColumns/items/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668552ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/2/properties/xColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668552ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/2/properties/yColumns/items/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668552ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/3/properties/xColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668552ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/3/properties/yColumns/items/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668553ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/4/properties/labelColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668553ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/4/properties/valueColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668553ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/5/properties/xColumn/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668553ms] [WARNING] strict mode: use allowUnionTypes to allow union type keyword at "https://ns.adobe.com/experience/dx-agent/data-schema/data-grid#/properties/metadata/properties/chartHints/items/oneOf/5/properties/yColumns/items/properties/columnKey" (strictTypes) @ https://cdn.experience.adobe.net/solutions/exc-dx-agent-ui/assets/498.95d6e9c51fcc5edc98cf.js:1
+[  668618ms] [LOG] testing click rule xdm data link @ https://exc-unifiedcontent.experience.adobe.net/static/launch/d4d114c60e50/1bdb1b16530b/launch-d521486a7544.min.js:1

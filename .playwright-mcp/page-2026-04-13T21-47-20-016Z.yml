@@ -1,0 +1,20 @@
+- generic [ref=e2]:
+  - progressbar "Loading" [ref=e6]
+  - generic [ref=e17]:
+    - banner [ref=e19]:
+      - generic [ref=e21]:
+        - button "Adobe Experience Cloud" [ref=e23]:
+          - img
+          - generic [ref=e24]: Adobe Experience Cloud
+        - generic [ref=e25]:
+          - button "Help" [ref=e26]:
+            - img [ref=e28]
+          - button "Notifications and Announcements" [ref=e32]:
+            - img [ref=e35]
+          - button "Switch to another Solution" [ref=e37]:
+            - img [ref=e39]
+          - button "Profile" [ref=e49]:
+            - figure [ref=e50]:
+              - img
+    - progressbar "Loading" [ref=e56]:
+      - img [ref=e57]

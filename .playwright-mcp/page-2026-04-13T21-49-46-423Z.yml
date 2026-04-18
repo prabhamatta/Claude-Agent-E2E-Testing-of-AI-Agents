@@ -1,0 +1,246 @@
+- generic [ref=e17]:
+  - banner [ref=e19]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - button "Skip to main content" [ref=e62]:
+          - generic [ref=e63]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e64]:
+          - img [ref=e66]
+        - button "Adobe Experience Cloud" [ref=e23]:
+          - img
+          - generic [ref=e24]: Adobe Experience Cloud
+      - group [ref=e70]:
+        - img [ref=e72]
+        - searchbox "Search" [ref=e74]
+      - generic [ref=e25]:
+        - button "Help" [ref=e26]:
+          - img [ref=e28]
+        - button "Notifications and Announcements. Has new announcement" [ref=e76]:
+          - img [ref=e80]
+        - button "Switch to another Solution" [ref=e37]:
+          - img [ref=e39]
+        - button "Profile" [ref=e49]:
+          - figure [ref=e50]:
+            - img "User Profile" [ref=e82]
+  - generic [ref=e51]:
+    - navigation "Side navigation menu" [ref=e84]:
+      - list [ref=e85]:
+        - listitem [ref=e86]:
+          - link "Home" [ref=e87] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e89]
+            - text: Home
+        - listitem [ref=e91]:
+          - link "AI Assistant" [ref=e92] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e94]
+            - text: AI Assistant
+        - listitem [ref=e97]:
+          - generic [ref=e98]:
+            - heading "AI extensibility" [level=3] [ref=e99]:
+              - button "AI extensibility" [expanded] [ref=e100]:
+                - img [ref=e101]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e103]:
+              - list [ref=e104]:
+                - listitem [ref=e105]:
+                  - link "Business context" [ref=e106] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e108]
+                    - text: Business context
+                - listitem [ref=e110]:
+                  - link "Integrations" [ref=e111] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e113]
+                    - text: Integrations
+    - iframe [active] [ref=e115]:
+      - generic [ref=f1e8]:
+        - generic [ref=f1e9]:
+          - banner [ref=f1e10]:
+            - generic [ref=f1e12]:
+              - button "All conversations" [ref=f1e13]:
+                - img [ref=f1e15]
+              - generic [ref=f1e19]: New conversation
+          - generic [ref=f1e23]:
+            - generic [ref=f1e256]:
+              - log "Chat" [ref=f1e24]:
+                - generic [ref=f1e257]:
+                  - generic [ref=f1e299]:
+                    - region "Bot message" [ref=f1e302]:
+                      - generic [ref=f1e304]:
+                        - generic [ref=f1e305]: "Chat interface:"
+                        - paragraph [ref=f1e311]: Hi AI Assistant!
+                    - region "Bot message" [ref=f1e314]:
+                      - generic [ref=f1e316]:
+                        - generic [ref=f1e317]: "Chat interface:"
+                        - paragraph [ref=f1e321]: Hello! 👋 How can I help you today with Adobe Experience Platform? If you have a question or need assistance, just let me know!
+                      - toolbar [ref=f1e327]:
+                        - button "Provide positive feedback" [ref=f1e328]:
+                          - img [ref=f1e330]
+                        - button "Provide suggestions for improvement" [ref=f1e332]:
+                          - img [ref=f1e334]
+                    - region "Bot message" [ref=f1e512]:
+                      - generic [ref=f1e514]:
+                        - generic [ref=f1e515]: "Chat interface:"
+                        - paragraph [ref=f1e521]: Could you please help me write SQL for data curation?
+                    - region "Bot message" [ref=f1e524]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f1e528]:
+                        - button "Reasoning complete Completed" [ref=f1e529]:
+                          - img [ref=f1e531]
+                          - generic [ref=f1e533]:
+                            - generic [ref=f1e535]: Reasoning complete
+                            - img "Completed" [ref=f1e536]
+                      - generic [ref=f1e540]:
+                        - generic [ref=f1e541]: "Chat interface: SQL Template Discovery and Data Preparation"
+                        - generic [ref=f1e545]:
+                          - generic [ref=f1e547]:
+                            - img [ref=f1e550]
+                            - heading "SQL Template Discovery and Data Preparation" [level=3] [ref=f1e555]
+                          - button "Preview" [ref=f1e557]:
+                            - img [ref=f1e559]
+                      - generic [ref=f1e563]:
+                        - generic [ref=f1e564]: "Chat interface:"
+                        - generic [ref=f1e567]:
+                          - paragraph [ref=f1e568]: "I have created a plan to help you write SQL for data curation. Here are the plan details:"
+                          - list [ref=f1e569]:
+                            - listitem [ref=f1e570]: Dataset Discovery and SQL Template Selection
+                            - listitem [ref=f1e571]: Save SQL template
+                            - listitem [ref=f1e572]: Schedule the SQL template for recurring execution
+                          - paragraph [ref=f1e573]: Would you like to proceed with this plan?
+                      - toolbar [ref=f1e579]:
+                        - button "Provide positive feedback" [ref=f1e580]:
+                          - img [ref=f1e582]
+                        - button "Provide suggestions for improvement" [ref=f1e584]:
+                          - img [ref=f1e586]
+                    - region "Bot message" [ref=f1e698]:
+                      - generic [ref=f1e700]:
+                        - generic [ref=f1e701]: "Chat interface:"
+                        - paragraph [ref=f1e707]: Proceed
+                    - region "Bot message" [ref=f1e710]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f1e714]:
+                        - button "Reasoning complete Completed" [ref=f1e715]:
+                          - img [ref=f1e717]
+                          - generic [ref=f1e719]:
+                            - generic [ref=f1e721]: Reasoning complete
+                            - img "Completed" [ref=f1e722]
+                      - generic [ref=f1e726]:
+                        - generic [ref=f1e727]: "Chat interface: SQL Template Discovery and Data Preparation"
+                        - generic [ref=f1e731]:
+                          - generic [ref=f1e733]:
+                            - img [ref=f1e736]
+                            - heading "SQL Template Discovery and Data Preparation" [level=3] [ref=f1e741]
+                          - button "Preview" [ref=f1e743]:
+                            - img [ref=f1e745]
+                      - generic [ref=f1e749]:
+                        - generic [ref=f1e750]: "Chat interface:"
+                        - paragraph [ref=f1e754]: To begin, could you please provide the name of the dataset you want to curate using SQL? This will help us select the right data for your curation workflow.
+                      - toolbar [ref=f1e760]:
+                        - button "Provide positive feedback" [ref=f1e761]:
+                          - img [ref=f1e763]
+                        - button "Provide suggestions for improvement" [ref=f1e765]:
+                          - img [ref=f1e767]
+                  - generic [ref=f1e258]:
+                    - region "Bot message" [ref=f1e770]:
+                      - generic [ref=f1e772]:
+                        - generic [ref=f1e773]: "Chat interface:"
+                        - paragraph [ref=f1e779]: luma_profiles, luma_orders
+                    - region "Bot message" [ref=f1e781]:
+                      - heading "Reasoning complete Completed" [level=3] [ref=f1e832]:
+                        - button "Reasoning complete Completed" [ref=f1e833]:
+                          - img [ref=f1e788]
+                          - generic [ref=f1e790]:
+                            - generic [ref=f1e834]: Reasoning complete
+                            - img "Completed" [ref=f1e835]
+                      - generic [ref=f1e839]:
+                        - generic [ref=f1e840]: "Chat interface: SQL Template Discovery and Data Preparation"
+                        - generic [ref=f1e844]:
+                          - generic [ref=f1e846]:
+                            - img [ref=f1e849]
+                            - heading "SQL Template Discovery and Data Preparation" [level=3] [ref=f1e854]
+                          - button "Preview" [pressed] [ref=f1e856]:
+                            - img [ref=f1e858]
+                      - toolbar [ref=f1e866]:
+                        - button "Provide positive feedback" [ref=f1e867]:
+                          - img [ref=f1e869]
+                        - button "Provide suggestions for improvement" [ref=f1e871]:
+                          - img [ref=f1e873]
+                    - alert [ref=f1e877]:
+                      - img "Warning" [ref=f1e878]
+                      - heading "Error" [level=3] [ref=f1e881]
+                      - generic [ref=f1e882]: Unable to complete your request. Please try again.
+              - button "Scroll to bottom" [ref=f1e26]:
+                - img [ref=f1e28]
+            - generic [ref=f1e33]:
+              - generic [ref=f1e665]:
+                - generic [ref=f1e666]:
+                  - generic [ref=f1e667]:
+                    - img [ref=f1e670]
+                    - heading "SQL Template Discovery and Data Preparation:" [level=3] [ref=f1e675]
+                  - generic [ref=f1e676]:
+                    - generic [ref=f1e677]: Dataset Discovery and SQL Template Selection
+                    - generic [ref=f1e678]: 1 / 3
+                - button "Preview" [ref=f1e680]:
+                  - img [ref=f1e682]
+              - generic [ref=f1e34]:
+                - generic [ref=f1e35]:
+                  - group [ref=f1e38]:
+                    - textbox "Chat input" [ref=f1e40]:
+                      - paragraph [ref=f1e827]
+                  - generic [ref=f1e42]:
+                    - generic [ref=f1e43]:
+                      - button "Data & object autocomplete" [ref=f1e44]:
+                        - img [ref=f1e46]
+                      - button "Prompt library" [ref=f1e48]:
+                        - img [ref=f1e50]
+                        - generic [ref=f1e53]: Prompt library
+                      - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f1e54]:
+                        - generic [ref=f1e55]:
+                          - img [ref=f1e57]
+                          - generic [ref=f1e61]: Experience Platform • L817 - Summit 2026 (VA7)
+                    - button "Submit" [disabled] [ref=f1e883]:
+                      - img [ref=f1e885]
+                - generic [ref=f1e68]:
+                  - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+                  - link "Please verify all generated responses." [ref=f1e69] [cursor=pointer]:
+                    - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html
+        - generic [ref=f1e439]:
+          - generic [ref=f1e440]:
+            - generic [ref=f1e441]:
+              - img [ref=f1e444]
+              - heading "SQL Template Discovery and Data Preparation" [level=3] [ref=f1e449]
+            - button "Close" [ref=f1e451]:
+              - img [ref=f1e453]
+          - generic [ref=f1e459]:
+            - generic [ref=f1e460]: "Expanded view: SQL Template Discovery and Data Preparation"
+            - generic [ref=f1e463]:
+              - text: "Goal: Help me write SQL for data curation."
+              - generic [ref=f1e464]:
+                - generic [ref=f1e465]:
+                  - generic [ref=f1e466]:
+                    - generic "In progress" [ref=f1e689]: "1"
+                    - generic [ref=f1e468]: Dataset Discovery and SQL Template Selection
+                  - button "Collapse phase" [expanded] [ref=f1e469]:
+                    - img [ref=f1e471]
+                - generic [ref=f1e473]:
+                  - generic [ref=f1e475]:
+                    - progressbar "In progress" [ref=f1e691]:
+                      - img [ref=f1e692]
+                    - generic [ref=f1e478]: 1.1 Validate dataset existence
+                  - generic [ref=f1e480]:
+                    - img "Pending" [ref=f1e481]
+                    - generic [ref=f1e483]: 1.2 Select the most suitable SQL template
+                  - generic [ref=f1e485]:
+                    - img "Pending" [ref=f1e486]
+                    - generic [ref=f1e488]: 1.3 Execute SQL Query
+              - generic [ref=f1e490]:
+                - generic [ref=f1e491]:
+                  - generic "Pending" [ref=f1e492]: "2"
+                  - generic [ref=f1e493]: Save SQL template
+                - button "Expand phase" [ref=f1e494]:
+                  - img [ref=f1e496]
+              - generic [ref=f1e499]:
+                - generic [ref=f1e500]:
+                  - generic "Pending" [ref=f1e501]: "3"
+                  - generic [ref=f1e502]: Schedule the SQL template for recurring execution
+                - button "Expand phase" [ref=f1e503]:
+                  - img [ref=f1e505]

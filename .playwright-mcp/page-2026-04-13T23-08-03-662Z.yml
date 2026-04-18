@@ -1,0 +1,210 @@
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Skip to main content" [ref=e12]:
+          - generic [ref=e13]: Skip to main content
+        - button "Toggle side navigation menu" [pressed] [ref=e96]:
+          - img [ref=e98]
+        - button "Adobe Experience Cloud" [ref=e18]:
+          - img
+          - generic [ref=e19]: Adobe Experience Cloud
+      - group [ref=e91]:
+        - img [ref=e93]
+        - searchbox "Search" [ref=e95]
+      - generic [ref=e20]:
+        - button "Help" [ref=e21]:
+          - img [ref=e23]
+        - button "Notifications and Announcements. Has new announcement" [ref=e101]:
+          - img [ref=e105]
+        - button "Switch to another Solution" [ref=e32]:
+          - img [ref=e34]
+        - button "Profile" [ref=e44]:
+          - figure [ref=e45]:
+            - img "User Profile" [ref=e107]
+  - generic [ref=e47]:
+    - navigation "Side navigation menu" [ref=e109]:
+      - list [ref=e110]:
+        - listitem [ref=e111]:
+          - link "Home" [ref=e112] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/home
+            - img [ref=e114]
+            - text: Home
+        - listitem [ref=e116]:
+          - link "AI Assistant" [ref=e117] [cursor=pointer]:
+            - /url: https://experience.adobe.com/#/@experienceshowcase/ai-assistant
+            - img [ref=e119]
+            - text: AI Assistant
+        - listitem [ref=e122]:
+          - generic [ref=e123]:
+            - heading "AI extensibility" [level=3] [ref=e124]:
+              - button "AI extensibility" [expanded] [ref=e125]:
+                - img [ref=e126]
+                - text: AI extensibility
+            - group "AI extensibility" [ref=e128]:
+              - list [ref=e129]:
+                - listitem [ref=e130]:
+                  - link "Business context" [ref=e131] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer
+                    - img [ref=e133]
+                    - text: Business context
+                - listitem [ref=e135]:
+                  - link "Integrations" [ref=e136] [cursor=pointer]:
+                    - /url: https://experience.adobe.com/#/@experienceshowcase/agent-composer/integrations
+                    - img [ref=e138]
+                    - text: Integrations
+    - iframe [active] [ref=e141]:
+      - generic [ref=f2e9]:
+        - banner [ref=f2e10]:
+          - generic [ref=f2e12]:
+            - button "All conversations" [ref=f2e13]:
+              - img [ref=f2e15]
+            - generic [ref=f2e19]: AI Assistant
+        - generic [ref=f2e23]:
+          - generic:
+            - generic:
+              - log "Chat" [ref=f2e24]
+              - button "Scroll to bottom" [ref=f2e26]:
+                - img [ref=f2e28]
+          - generic [ref=f2e32]: Welcome, Seat 02
+          - generic [ref=f2e34]:
+            - generic [ref=f2e35]:
+              - group [ref=f2e38]:
+                - generic [ref=f2e39]:
+                  - textbox "Chat input" [active] [ref=f2e40]:
+                    - paragraph [ref=f2e41]
+                  - generic: Ask AI Assistant anything
+              - generic [ref=f2e42]:
+                - generic [ref=f2e43]:
+                  - button "Data & object autocomplete" [ref=f2e44]:
+                    - img [ref=f2e46]
+                  - button "Prompt library" [ref=f2e48]:
+                    - img [ref=f2e50]
+                    - generic [ref=f2e53]: Prompt library
+                  - button "Experience Platform • L817 - Summit 2026 (VA7)" [ref=f2e54]:
+                    - generic [ref=f2e55]:
+                      - img [ref=f2e57]
+                      - generic [ref=f2e61]: Experience Platform • L817 - Summit 2026 (VA7)
+                - button "Submit" [disabled] [ref=f2e63]:
+                  - img [ref=f2e65]
+            - generic [ref=f2e68]:
+              - text: AI Assistant is powered by Adobe Experience Platform Agent Orchestrator.
+              - link "Please verify all generated responses." [ref=f2e69] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html
+          - generic [ref=f2e70]:
+            - generic [ref=f2e72]:
+              - generic [ref=f2e73]: Suggested prompts
+              - button "View all prompts" [ref=f2e74]:
+                - generic [ref=f2e75]: View all prompts
+            - grid "Card view" [ref=f2e78]:
+              - row "A user cannot access authoring environment. What should I verify?" [ref=f2e79]:
+                - gridcell "A user cannot access authoring environment. What should I verify? General Learn Experience Manager" [ref=f2e80]:
+                  - generic [ref=f2e82]:
+                    - generic [ref=f2e84]: A user cannot access authoring environment. What should I verify?
+                    - list [ref=f2e85]:
+                      - listitem [ref=f2e86]:
+                        - generic [ref=f2e88]: General
+                      - listitem [ref=f2e89]:
+                        - generic [ref=f2e91]: Learn
+                      - listitem [ref=f2e92]:
+                        - generic [ref=f2e94]: Experience Manager
+              - row "Analyze my failed pipeline called ' [pipeline name] '" [ref=f2e95]:
+                - gridcell "Analyze my failed pipeline called ' [pipeline name] ' Development Troubleshooting Experience Manager" [ref=f2e96]:
+                  - generic [ref=f2e98]:
+                    - generic [ref=f2e100]:
+                      - text: Analyze my failed pipeline called '
+                      - generic [ref=f2e101]: "[pipeline name]"
+                      - text: "'"
+                    - list [ref=f2e102]:
+                      - listitem [ref=f2e103]:
+                        - generic [ref=f2e105]: Development
+                      - listitem [ref=f2e106]:
+                        - generic [ref=f2e108]: Troubleshooting
+                      - listitem [ref=f2e109]:
+                        - generic [ref=f2e111]: Experience Manager
+              - row "Analyze my pipeline execution ID [execution ID]" [ref=f2e112]:
+                - gridcell "Analyze my pipeline execution ID [execution ID] Development Troubleshooting Experience Manager" [ref=f2e113]:
+                  - generic [ref=f2e115]:
+                    - generic [ref=f2e117]:
+                      - text: Analyze my pipeline execution ID
+                      - generic [ref=f2e118]: "[execution ID]"
+                    - list [ref=f2e119]:
+                      - listitem [ref=f2e120]:
+                        - generic [ref=f2e122]: Development
+                      - listitem [ref=f2e123]:
+                        - generic [ref=f2e125]: Troubleshooting
+                      - listitem [ref=f2e126]:
+                        - generic [ref=f2e128]: Experience Manager
+              - row "are there any pngs in folder [folder name]?" [ref=f2e129]:
+                - gridcell "are there any pngs in folder [folder name] ? Content Discovery Find Experience Manager" [ref=f2e130]:
+                  - generic [ref=f2e132]:
+                    - generic [ref=f2e134]:
+                      - text: are there any pngs in folder
+                      - generic [ref=f2e135]: "[folder name]"
+                      - text: "?"
+                    - list [ref=f2e136]:
+                      - listitem [ref=f2e137]:
+                        - generic [ref=f2e139]: Content
+                      - listitem [ref=f2e140]:
+                        - generic [ref=f2e142]: Discovery
+                      - listitem [ref=f2e143]:
+                        - generic [ref=f2e145]: Find
+                      - listitem [ref=f2e146]:
+                        - generic [ref=f2e148]: Experience Manager
+              - row "Are there audience segment conflicts in +[journey]" [ref=f2e149]:
+                - gridcell "Are there audience segment conflicts in +[journey] Journeys Analyze Journey Optimizer" [ref=f2e150]:
+                  - generic [ref=f2e152]:
+                    - generic [ref=f2e154]:
+                      - text: Are there audience segment conflicts in
+                      - generic [ref=f2e155]: +[journey]
+                    - list [ref=f2e156]:
+                      - listitem [ref=f2e157]:
+                        - generic [ref=f2e159]: Journeys
+                      - listitem [ref=f2e160]:
+                        - generic [ref=f2e162]: Analyze
+                      - listitem [ref=f2e163]:
+                        - generic [ref=f2e165]: Journey Optimizer
+              - row "Create a journey for +[audience]. Send a message using [channel] letting the user know about new products available." [ref=f2e166]:
+                - gridcell "Create a journey for +[audience] . Send a message using [channel] letting the user know about new products available. Journeys Create Journey Optimizer" [ref=f2e167]:
+                  - generic [ref=f2e169]:
+                    - generic [ref=f2e171]:
+                      - text: Create a journey for
+                      - generic [ref=f2e172]: +[audience]
+                      - text: . Send a message using
+                      - generic [ref=f2e173]: "[channel]"
+                      - text: letting the user know about new products available.
+                    - list [ref=f2e174]:
+                      - listitem [ref=f2e175]:
+                        - generic [ref=f2e177]: Journeys
+                      - listitem [ref=f2e178]:
+                        - generic [ref=f2e180]: Create
+                      - listitem [ref=f2e181]:
+                        - generic [ref=f2e183]: Journey Optimizer
+              - row "Create a journey triggered when a new user is registered. Send a welcome message using [channel]. Wait 2 days and check for a reaction." [ref=f2e184]:
+                - gridcell "Create a journey triggered when a new user is registered. Send a welcome message using [channel] . Wait 2 days and check for a reaction. Journeys Create Journey Optimizer" [ref=f2e185]:
+                  - generic [ref=f2e187]:
+                    - generic [ref=f2e189]:
+                      - text: Create a journey triggered when a new user is registered. Send a welcome message using
+                      - generic [ref=f2e190]: "[channel]"
+                      - text: . Wait 2 days and check for a reaction.
+                    - list [ref=f2e191]:
+                      - listitem [ref=f2e192]:
+                        - generic [ref=f2e194]: Journeys
+                      - listitem [ref=f2e195]:
+                        - generic [ref=f2e197]: Create
+                      - listitem [ref=f2e198]:
+                        - generic [ref=f2e200]: Journey Optimizer
+              - row "Create a journey triggered when the game score reaches 50 points. Target +[audience] with a promotional deal for a food or drink discount." [ref=f2e201]:
+                - gridcell "Create a journey triggered when the game score reaches 50 points. Target +[audience] with a promotional deal for a food or drink discount. Journeys Create Journey Optimizer" [ref=f2e202]:
+                  - generic [ref=f2e204]:
+                    - generic [ref=f2e206]:
+                      - text: Create a journey triggered when the game score reaches 50 points. Target
+                      - generic [ref=f2e207]: +[audience]
+                      - text: with a promotional deal for a food or drink discount.
+                    - list [ref=f2e208]:
+                      - listitem [ref=f2e209]:
+                        - generic [ref=f2e211]: Journeys
+                      - listitem [ref=f2e212]:
+                        - generic [ref=f2e214]: Create
+                      - listitem [ref=f2e215]:
+                        - generic [ref=f2e217]: Journey Optimizer
