@@ -12,7 +12,7 @@ End-to-end testing of L817 ("Build the Agentic Enterprise") exercises using Play
 
 ```
 Email:    L817-02@adobeeventlab.com
-Password: Summit2026!
+Password: XXXXX
 Base URL: https://experience.adobe.com/#/@experienceshowcase/ai-assistant/chat
 ```
 
